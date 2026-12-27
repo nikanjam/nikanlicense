@@ -1,0 +1,1658 @@
+[
+ {
+  "slug": "canva-pro",
+  "name": "کانوا پرو",
+  "brand": "Canva Pro",
+  "category": "طراحی و ویدیو",
+  "tagline": "طراحی گرافیک، قالب آماده و ابزارهای هوش مصنوعی کانوا",
+  "description": "با کانوا پرو به کتابخانه‌ای از قالب‌های آماده، ابزارهای حذف پس‌زمینه، تولید تصویر با هوش مصنوعی و همکاری تیمی دسترسی دارید. اشتراک روی اکانت شخصی خودتان فعال می‌شود و قابل تمدید است.",
+  "image": "/products/canva-pro.png",
+  "badge": "پرفروش",
+  "featured": true,
+  "sortOrder": 0,
+  "sourceUrl": "https://license-market.ir/product/Canva-Pro",
+  "plans": [
+   {
+    "label": "1 ماهه (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (عضو فمیلی)",
+    "price": 179000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "1 ماهه (قابل تمدید و بدون تعویض اکانت) / اکانت اختصاصی و پیش ساخته (پرسونال)",
+    "price": 299000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "1 ماهه (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (پرسونال)",
+    "price": 2259000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "2 ماهه (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (عضو فمیلی)",
+    "price": 259000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "3 ماهه (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (عضو فمیلی)",
+    "price": 379000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "6 ماهه (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (عضو فمیلی)",
+    "price": 759000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "یکساله (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (عضو فمیلی)",
+    "price": 1199000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "یکساله (قابل تمدید و بدون تعویض اکانت) / شارژ اکانت شخصی شما (پرسونال)",
+    "price": 16809000,
+    "note": "",
+    "sortOrder": 7
+   }
+  ]
+ },
+ {
+  "slug": "chatgpt-plus",
+  "name": "چت‌جی‌پی‌تی پلاس",
+  "brand": "ChatGPT",
+  "category": "هوش مصنوعی",
+  "tagline": "دستیار هوشمند OpenAI برای نوشتن، کدنویسی و تحلیل",
+  "description": "اشتراک ChatGPT Plus و Pro دسترسی به جدیدترین مدل‌های OpenAI، تولید تصویر، تحلیل فایل و پاسخ‌های سریع‌تر را فراهم می‌کند. فعال‌سازی روی ایمیل یا اکانت شخصی شما انجام می‌شود.",
+  "image": "/products/chatgpt-plus.png",
+  "badge": "پرفروش",
+  "featured": true,
+  "sortOrder": 1,
+  "sourceUrl": "https://license-market.ir/product/ChatGPT-Plus",
+  "plans": [
+   {
+    "label": "یک ماهه Plus (شارژ آنی⚡) / نیمه اختصاصی (فقط WEB)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "یک ماهه Plus (شارژ آنی⚡) / اشتراکی (WEB+APP)",
+    "price": 217000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه Plus (شارژ آنی⚡) / اختصاصی (اکانت پیش ساخته)",
+    "price": 4659000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یک ماهه Plus (شارژ آنی⚡) / اختصاصی (شارژ اکانت شما)",
+    "price": 7329000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "یک ماهه Pro (شارژ آنی⚡) / نیمه اختصاصی (فقط WEB)",
+    "price": 2999000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "یک ماهه Pro (شارژ آنی⚡) / اختصاصی (اکانت پیش ساخته)",
+    "price": 33489000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "یک ماهه Pro (شارژ آنی⚡) / اختصاصی (شارژ اکانت شما)",
+    "price": 34139000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "(انتخاب کنید) / (انتخاب کنید)",
+    "price": 499000,
+    "note": "",
+    "sortOrder": 7
+   }
+  ]
+ },
+ {
+  "slug": "spotify-premium",
+  "name": "اسپاتیفای پرمیوم",
+  "brand": "Spotify",
+  "category": "سرگرمی و موسیقی",
+  "tagline": "موسیقی و پادکست بدون تبلیغ، قابل شارژ روی اکانت شخصی",
+  "description": "اسپاتیفای پرمیوم پخش بدون تبلیغ، دانلود آفلاین و کیفیت صدای بالا را فراهم می‌کند. پلن‌های انفرادی، دو نفره و خانوادگی با شارژ روی اکانت شخصی شما ارائه می‌شود.",
+  "image": "/products/spotify-premium.png",
+  "badge": "پرفروش",
+  "featured": true,
+  "sortOrder": 2,
+  "sourceUrl": "https://license-market.ir/product/Spotify-Premium",
+  "plans": [
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (انفرادی)",
+    "price": 1079000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "یکساله (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (انفرادی)",
+    "price": 6329000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (عضو فمیلی)",
+    "price": 199000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اکانت شخصی / دو کاربره (Duo)",
+    "price": 1329000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اکانت شخصی / دو کاربره (Duo)",
+    "price": 3159000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "شش ماهه (قابل تمدید) / شارژ اکانت شخصی / دو کاربره (Duo)",
+    "price": 5829000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "یکساله (قابل تمدید) / شارژ اکانت شخصی / دو کاربره (Duo)",
+    "price": 10079000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (انفرادی)",
+    "price": 2329000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "شش ماهه (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (انفرادی)",
+    "price": 4499000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (عضو فمیلی)",
+    "price": 649000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "شش ماهه (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (عضو فمیلی)",
+    "price": 2529000,
+    "note": "",
+    "sortOrder": 10
+   },
+   {
+    "label": "یکساله (قابل تمدید) / شارژ اکانت شخصی / تک کاربره (عضو فمیلی)",
+    "price": 4069000,
+    "note": "",
+    "sortOrder": 11
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اکانت شخصی / 6 کاربره (اکانت فمیلی مادر)",
+    "price": 999000,
+    "note": "",
+    "sortOrder": 12
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اکانت شخصی / 6 کاربره (اکانت فمیلی مادر)",
+    "price": 495000,
+    "note": "",
+    "sortOrder": 13
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / اکانت ندارم / تک کاربره (عضو فمیلی)",
+    "price": 139000,
+    "note": "",
+    "sortOrder": 14
+   },
+   {
+    "label": "شش ماهه (قابل تمدید) / شارژ اکانت شخصی / 6 کاربره (اکانت فمیلی مادر)",
+    "price": 1699000,
+    "note": "",
+    "sortOrder": 15
+   },
+   {
+    "label": "یکساله (قابل تمدید) / شارژ اکانت شخصی / 6 کاربره (اکانت فمیلی مادر)",
+    "price": 3270000,
+    "note": "",
+    "sortOrder": 16
+   },
+   {
+    "label": "(انتخاب کنید) / شارژ اکانت شخصی / تک کاربره (عضو فمیلی)",
+    "price": 4700,
+    "note": "",
+    "sortOrder": 17
+   }
+  ]
+ },
+ {
+  "slug": "claude",
+  "name": "کلاد",
+  "brand": "Claude",
+  "category": "هوش مصنوعی",
+  "tagline": "مدل زبانی Anthropic با پاسخ‌های دقیق و متن‌های بلند",
+  "description": "کلاد یک دستیار هوشمند برای نوشتن، خلاصه‌سازی و تحلیل متن‌های طولانی است. پلن‌های مختلف شامل شارژ اعتبار API و اشتراک ماهانه روی اکانت شما ارائه می‌شود.",
+  "image": "/products/claude.png",
+  "badge": "پیشنهاد ویژه",
+  "featured": true,
+  "sortOrder": 3,
+  "sourceUrl": "https://license-market.ir/product/Claude",
+  "plans": [
+   {
+    "label": "شارژ اعتبار API (سرویس واسط) / 10 دلار (یک ماهه)",
+    "price": 799000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "شارژ اعتبار API (سرویس واسط) / 100 دلار (یک ماهه)",
+    "price": 3999000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "شارژ اعتبار API (سرویس واسط) / 500 دلار (یک ماهه)",
+    "price": 8499000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "اختصاصی (شارژ قانونی اکانت شما) / یک ماهه Claude Pro (قابل تمدید)",
+    "price": 7329000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "پیش ساخته و اشتراکی / یک ماهه Claude Pro (قابل تمدید)",
+    "price": 3329000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "اختصاصی (شارژ قانونی اکانت شما) / یک ماهه Max 5x (قابل تمدید)",
+    "price": 43889000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "اختصاصی (شارژ قانونی اکانت شما) / یک ماهه Max 20x (قابل تمدید)",
+    "price": 77789000,
+    "note": "",
+    "sortOrder": 6
+   }
+  ]
+ },
+ {
+  "slug": "grammarly",
+  "name": "گرامرلی",
+  "brand": "Grammarly",
+  "category": "ابزار حرفه‌ای",
+  "tagline": "غلط‌یاب و ویرایشگر انگلیسی با پیشنهادهای هوشمند",
+  "description": "گرامرلی متن‌های انگلیسی شما را از نظر گرامر، املا و لحن بررسی و اصلاح می‌کند. اشتراک قانونی با تحویل آنی روی ایمیل شما فعال می‌شود.",
+  "image": "/products/grammarly.png",
+  "badge": "پرفروش",
+  "featured": true,
+  "sortOrder": 4,
+  "sourceUrl": "https://license-market.ir/product/Grammarly",
+  "plans": [
+   {
+    "label": "1 ماهه (قابل تمدید) / قانونی و اشتراکی (ارسال خودکار و آنی⚡)",
+    "price": 329000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "3 ماهه (قابل تمدید) / قانونی و اشتراکی (ارسال خودکار و آنی⚡)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "12 ماهه (قابل تمدید) / قانونی و اشتراکی (ارسال خودکار و آنی⚡)",
+    "price": 1729000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "1 ماهه (قابل تمدید) / پرداخت ارزی روی اکانت شما",
+    "price": 3659000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "3 ماهه (قابل تمدید) / پرداخت ارزی روی اکانت شما",
+    "price": 6659000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "12 ماهه (قابل تمدید) / پرداخت ارزی روی اکانت شما",
+    "price": 12989000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "(انتخاب کنید) / پرداخت ارزی روی اکانت شما",
+    "price": 1500,
+    "note": "",
+    "sortOrder": 6
+   }
+  ]
+ },
+ {
+  "slug": "netflix",
+  "name": "نتفلیکس",
+  "brand": "Netflix",
+  "category": "سرگرمی و موسیقی",
+  "tagline": "اشتراک فیلم و سریال با کیفیت 4K Ultra HD",
+  "description": "نتفلیکس دسترسی به فیلم‌ها و سریال‌های محبوب با کیفیت 4K Ultra HD را فراهم می‌کند. پلن‌های اشتراکی یک تا شش ماهه با قابلیت تمدید موجود است.",
+  "image": "/products/netflix.png",
+  "badge": "پرطرفدار",
+  "featured": true,
+  "sortOrder": 5,
+  "sourceUrl": "https://license-market.ir/product/Netflix",
+  "plans": [
+   {
+    "label": "اشتراکی یک ماهه / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 609000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "اشتراکی دو ماهه / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 1219000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "اشتراکی سه ماهه / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 1909000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "اشتراکی چهار ماهه / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 2609000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "اختصاصی یک ماهه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 4349000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "اختصاصی دو ماهه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 8699000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "اختصاصی سه ماهه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 12599000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "اختصاصی شش ماهه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 24599000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "اختصاصی 32 روزه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 485000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "اختصاصی 69 روزه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 549000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "اختصاصی 40 روزه (شارژ اکانت شخصی) / Premium 4K Ultra HD (قابل تمدید)",
+    "price": 4839000,
+    "note": "",
+    "sortOrder": 10
+   },
+   {
+    "label": "اشتراکی یک روزه / Standard HD (قابل تمدید)",
+    "price": 9900,
+    "note": "",
+    "sortOrder": 11
+   }
+  ]
+ },
+ {
+  "slug": "youtube-premium",
+  "name": "یوتیوب پرمیوم",
+  "brand": "YouTube",
+  "category": "سرگرمی و موسیقی",
+  "tagline": "ویدیو بدون تبلیغ و پخش پس‌زمینه با یوتیوب پرمیوم",
+  "description": "یوتیوب پرمیوم ویدیوها را بدون تبلیغ و با پخش پس‌زمینه پخش می‌کند و شامل سرویس YouTube Music هم می‌شود. اشتراک روی اکانت گوگل شخصی شما فعال می‌شود.",
+  "image": "/products/youtube-premium.png",
+  "badge": "پرفروش",
+  "featured": false,
+  "sortOrder": 6,
+  "sourceUrl": "https://license-market.ir/product/YouTube-Premium",
+  "plans": [
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 1 ماهه (عضو فمیلی)",
+    "price": 199000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 3 ماهه (عضو فمیلی)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 6 ماهه (عضو فمیلی)",
+    "price": 1099000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 12 ماهه (عضو فمیلی)",
+    "price": 2179000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 1 ماهه (انفرادی)",
+    "price": 1419000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 3 ماهه (انفرادی)",
+    "price": 4165000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 6 ماهه (انفرادی)",
+    "price": 8819000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "شارژ قانونی اکانت شخصی شما / 12 ماهه (انفرادی)",
+    "price": 14809000,
+    "note": "",
+    "sortOrder": 7
+   }
+  ]
+ },
+ {
+  "slug": "cursor-ai",
+  "name": "کرسر",
+  "brand": "Cursor AI",
+  "category": "هوش مصنوعی",
+  "tagline": "ادیتور کدنویسی با هوش مصنوعی برای توسعه‌ی سریع‌تر",
+  "description": "کرسر ادیتوری مبتنی بر VS Code است که با هوش مصنوعی کدنویسی، دیباگ و بازنویسی کد را سریع‌تر می‌کند. پلن‌های Plus، Pro، Premium، Super و Ultra به‌صورت ماهانه ارائه می‌شوند.",
+  "image": "/products/cursor-ai.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 7,
+  "sourceUrl": "https://license-market.ir/product/Cursor-AI",
+  "plans": [
+   {
+    "label": "Premium (اختصاصی و پیش ساخته) / 1 ماهه (قابل تمدید)",
+    "price": 6329000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "Super (اختصاصی و پیش ساخته) / 1 ماهه (قابل تمدید)",
+    "price": 20469000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "Ultra (اختصاصی و پیش ساخته) / 1 ماهه (قابل تمدید)",
+    "price": 32235000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "Plus (شارژ قانونی اکانت شما) / 1 ماهه (قابل تمدید)",
+    "price": 3659000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "Premium (شارژ قانونی اکانت شما) / 1 ماهه (قابل تمدید)",
+    "price": 10989000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "Super (شارژ قانونی اکانت شما) / 1 ماهه (قابل تمدید)",
+    "price": 34139000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "Ultra (شارژ قانونی اکانت شما) / 1 ماهه (قابل تمدید)",
+    "price": 67419000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "Plus (شارژ قانونی اکانت شما) / 12 ماهه (قابل تمدید)",
+    "price": 28059000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "Premium (شارژ قانونی اکانت شما) / 12 ماهه (قابل تمدید)",
+    "price": 97239000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "Super (شارژ قانونی اکانت شما) / 12 ماهه (قابل تمدید)",
+    "price": 313129000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "Ultra (شارژ قانونی اکانت شما) / 12 ماهه (قابل تمدید)",
+    "price": 618249000,
+    "note": "",
+    "sortOrder": 10
+   }
+  ]
+ },
+ {
+  "slug": "capcut",
+  "name": "کپ‌کات",
+  "brand": "CapCut",
+  "category": "طراحی و ویدیو",
+  "tagline": "ویرایش ویدیو موبایل و دسکتاپ با امکانات پرو",
+  "description": "کپ‌کات با امکانات حرفه‌ای ویرایش ویدیو، زیرنویس خودکار و جلوه‌های ویژه روی موبایل و دسکتاپ در دسترس است. نسخه پرو برای تمام سیستم‌عامل‌ها فعال می‌شود.",
+  "image": "/products/capcut.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 8,
+  "sourceUrl": "https://license-market.ir/product/CapCut",
+  "plans": [
+   {
+    "label": "قانونی (پیش ساخته و آنی⚡) / یک ماهه PRO (تمام OS ها)",
+    "price": 509000,
+    "note": "",
+    "sortOrder": 0
+   }
+  ]
+ },
+ {
+  "slug": "microsoft-365",
+  "name": "مایکروسافت ۳۶۵",
+  "brand": "Microsoft 365",
+  "category": "ابزار حرفه‌ای",
+  "tagline": "آفیس کامل: Word، Excel، PowerPoint و فضای ابری",
+  "description": "مایکروسافت ۳۶۵ شامل نسخه کامل Word، Excel، PowerPoint و یک ترابایت فضای ابری OneDrive است. اشتراک روی اکانت شخصی شما با دوره‌های یک تا دوازده ماهه فعال می‌شود.",
+  "image": "/products/microsoft-365.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 9,
+  "sourceUrl": "https://license-market.ir/product/Microsoft-365",
+  "plans": [
+   {
+    "label": "یک ماهه Microsoft 365 (قابل تمدید) / شارژ اکانت شما (بدون لاگین)",
+    "price": 399000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "سه ماهه Microsoft 365 (قابل تمدید) / شارژ اکانت شما (بدون لاگین)",
+    "price": 1719000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "شش ماهه Microsoft 365 (قابل تمدید) / شارژ اکانت شما (بدون لاگین)",
+    "price": 2809000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یکساله Microsoft 365 (قابل تمدید) / شارژ اکانت شما (بدون لاگین)",
+    "price": 2499000,
+    "note": "",
+    "sortOrder": 3
+   }
+  ]
+ },
+ {
+  "slug": "google-gemini",
+  "name": "گوگل جمنای",
+  "brand": "Google Gemini",
+  "category": "هوش مصنوعی",
+  "tagline": "دستیار هوشمند گوگل با پلن‌های Plus، Pro و Ultra",
+  "description": "گوگل جمنای دستیار هوشمند گوگل برای نوشتن، تحلیل داده، کدنویسی و تولید تصویر است. پلن‌های Plus، Pro و Ultra با دوره‌های یک‌ماهه و یک‌ساله روی اکانت شخصی شما فعال می‌شود.",
+  "image": "/products/google-gemini.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 10,
+  "sourceUrl": "https://license-market.ir/product/Google-Gemini",
+  "plans": [
+   {
+    "label": "یک ماهه Google AI Plus / شارژ اکانت شما با ضمانت",
+    "price": 2329000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "یک ماهه Google AI Pro / شارژ اکانت شما با ضمانت",
+    "price": 7329000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه Google AI Ultra 5x / شارژ اکانت شما با ضمانت",
+    "price": 32839000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یک ماهه Google AI Ultra 20x / شارژ اکانت شما با ضمانت",
+    "price": 65319000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "یکساله Google AI Plus / شارژ اکانت شما با ضمانت",
+    "price": 17169000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "یکساله Google AI Pro / شارژ اکانت شما با ضمانت",
+    "price": 65149000,
+    "note": "",
+    "sortOrder": 5
+   }
+  ]
+ },
+ {
+  "slug": "grok",
+  "name": "گروک",
+  "brand": "Grok",
+  "category": "هوش مصنوعی",
+  "tagline": "دستیار هوش مصنوعی xAI با پلن‌های Premium تا Ultra",
+  "description": "گروک دستیار هوش مصنوعی xAI با دسترسی به اطلاعات لحظه‌ای شبکه‌های اجتماعی و تولید تصویر است. پلن‌های Premium، Plus، Super و Ultra برای یک ماهه یا یکساله ارائه می‌شود.",
+  "image": "/products/grok.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 11,
+  "sourceUrl": "https://license-market.ir/product/Grok",
+  "plans": [
+   {
+    "label": "Premium (پیش ساخته و اشتراکی) / یک ماهه (قابل تمدید)",
+    "price": 999000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "Plus (شارژ اکانت شما) / یک ماهه (قابل تمدید)",
+    "price": 3659000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "Premium (شارژ اکانت شما) / یک ماهه (قابل تمدید)",
+    "price": 10989000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "Super (شارژ اکانت شما) / یک ماهه (قابل تمدید)",
+    "price": 34139000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "Ultra (شارژ اکانت شما) / یک ماهه (قابل تمدید)",
+    "price": 66119000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "Plus (شارژ اکانت شما) / یکساله (قابل تمدید)",
+    "price": 26409000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "Premium (شارژ اکانت شما) / یکساله (قابل تمدید)",
+    "price": 97239000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "Super (شارژ اکانت شما) / یکساله (قابل تمدید)",
+    "price": 313129000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "Ultra (شارژ اکانت شما) / یکساله (قابل تمدید)",
+    "price": 618249000,
+    "note": "",
+    "sortOrder": 8
+   }
+  ]
+ },
+ {
+  "slug": "apple-one",
+  "name": "اپل وان",
+  "brand": "Apple One",
+  "category": "اکانت و فضای ابری",
+  "tagline": "باندل کامل سرویس‌های اپل در یک اشتراک",
+  "description": "اپل وان سرویس‌های Apple Music، Apple TV+، iCloud+ و Arcade را در یک بسته‌ی اقتصادی ارائه می‌دهد. اشتراک به‌صورت خودکار روی اکانت شما شارژ می‌شود.",
+  "image": "/products/apple-one.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 12,
+  "sourceUrl": "https://license-market.ir/product/Apple-One",
+  "plans": [
+   {
+    "label": "شارژ اپل آیدی شما (بدون لاگین و قابل تمدید) / یک ماهه (عضو فمیلی | هند)",
+    "price": 499000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "شارژ اپل آیدی شما (بدون لاگین و قابل تمدید) / دو ماهه (عضو فمیلی | آمریکا)",
+    "price": 1199000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "شارژ اپل آیدی شما (بدون لاگین و قابل تمدید) / 12 ماهه (عضو فمیلی | هند)",
+    "price": 6000000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "شارژ اپل آیدی شما (بدون لاگین و قابل تمدید) / یک ماهه Individual (تک کاربره - انفرادی)",
+    "price": 4520000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "شارژ اپل آیدی شما (بدون لاگین و قابل تمدید) / یک ماهه Family (5 کاربره - مالک فمیلی)",
+    "price": 5849000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "شارژ اپل آیدی شما (بدون لاگین و قابل تمدید) / یک ماهه Premier (5 کاربره - مالک فمیلی)",
+    "price": 8449000,
+    "note": "",
+    "sortOrder": 5
+   }
+  ]
+ },
+ {
+  "slug": "telegram-premium",
+  "name": "تلگرام پرمیوم",
+  "brand": "Telegram",
+  "category": "سرگرمی و موسیقی",
+  "tagline": "استیکرهای اختصاصی، آپلود سریع و امکانات ویژه تلگرام",
+  "description": "تلگرام پرمیوم استیکرهای اختصاصی، سرعت دانلود بالاتر، آپلود فایل بزرگ‌تر و نشان ویژه را به اکانت شما اضافه می‌کند. شارژ قانونی روی اکانت شخصی شما انجام می‌شود.",
+  "image": "/products/telegram-premium.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 13,
+  "sourceUrl": "https://license-market.ir/product/Telegram-Premium",
+  "plans": [
+   {
+    "label": "1 ماهه / شارژ قانونی اکانت تلگرام (نیازمند لاگین)",
+    "price": 298000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "3 ماهه (فعالسازی در لحظه و آنی⚡️) / شارژ قانونی اکانت تلگرام (بدون لاگین)",
+    "price": 4329000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "6 ماهه (فعالسازی در لحظه و آنی⚡️) / شارژ قانونی اکانت تلگرام (بدون لاگین)",
+    "price": 5499000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یکساله / شارژ قانونی اکانت تلگرام (نیازمند لاگین)",
+    "price": 9989000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "یکساله (فعالسازی در لحظه و آنی⚡️) / شارژ قانونی اکانت تلگرام (بدون لاگین)",
+    "price": 9989000,
+    "note": "",
+    "sortOrder": 4
+   }
+  ]
+ },
+ {
+  "slug": "apple-music",
+  "name": "اپل موزیک",
+  "brand": "Apple Music",
+  "category": "سرگرمی و موسیقی",
+  "tagline": "بیش از ۱۰۰ میلیون آهنگ با کیفیت لاس‌لس",
+  "description": "اپل موزیک کتابخانه‌ای بیش از ۱۰۰ میلیون آهنگ با کیفیت لاس‌لس و فضای بی‌نهایت پخش آفلاین دارد. پلن‌های عضو فمیلی آمریکا و ترکیه با دوره‌های مختلف ارائه می‌شود.",
+  "image": "/products/apple-music.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 14,
+  "sourceUrl": "https://license-market.ir/product/Apple-Music",
+  "plans": [
+   {
+    "label": "🇹🇷 ترکیه (عضو فمیلی) / 1 ماهه",
+    "price": 479000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "🇹🇷 ترکیه (عضو فمیلی) / 2 ماهه",
+    "price": 869000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "🇺🇸 آمریکا (عضو فمیلی) / 2 ماهه",
+    "price": 1329000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "🇺🇸 آمریکا (عضو فمیلی) / 2 ماهه",
+    "price": 1665000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "🇹🇷 ترکیه (عضو فمیلی) / 2 ماهه",
+    "price": 909000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "🇹🇷 ترکیه (عضو فمیلی) / 3 ماهه",
+    "price": 1349000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "🇹🇷 ترکیه (عضو فمیلی) / 6 ماهه",
+    "price": 2649000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "🇹🇷 ترکیه (عضو فمیلی) / 12 ماهه",
+    "price": 4779000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": " 🇹🇷 ترکیه (انفرادی) [شارژ آنی⚡️] / 1 ماهه",
+    "price": 959000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": " 🇹🇷 ترکیه (انفرادی) [شارژ آنی⚡️] / 2 ماهه",
+    "price": 1829000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": " 🇹🇷 ترکیه (انفرادی) [شارژ آنی⚡️] / 3 ماهه",
+    "price": 2699000,
+    "note": "",
+    "sortOrder": 10
+   },
+   {
+    "label": " 🇹🇷 ترکیه (انفرادی) [شارژ آنی⚡️] / 6 ماهه",
+    "price": 5219000,
+    "note": "",
+    "sortOrder": 11
+   },
+   {
+    "label": " 🇹🇷 ترکیه (انفرادی) [شارژ آنی⚡️] / 12 ماهه",
+    "price": 9659000,
+    "note": "",
+    "sortOrder": 12
+   },
+   {
+    "label": "🇺🇸 آمریکا (انفرادی) [شارژ آنی⚡️] / 1 ماهه",
+    "price": 4329000,
+    "note": "",
+    "sortOrder": 13
+   },
+   {
+    "label": "🇺🇸 آمریکا (انفرادی) [شارژ آنی⚡️] / 2 ماهه",
+    "price": 8489000,
+    "note": "",
+    "sortOrder": 14
+   },
+   {
+    "label": "🇺🇸 آمریکا (انفرادی) [شارژ آنی⚡️] / 3 ماهه",
+    "price": 12825000,
+    "note": "",
+    "sortOrder": 15
+   },
+   {
+    "label": "🇺🇸 آمریکا (انفرادی) [شارژ آنی⚡️] / 6 ماهه",
+    "price": 25419000,
+    "note": "",
+    "sortOrder": 16
+   },
+   {
+    "label": "🇺🇸 آمریکا (انفرادی) [شارژ آنی⚡️] / 12 ماهه",
+    "price": 49269000,
+    "note": "",
+    "sortOrder": 17
+   }
+  ]
+ },
+ {
+  "slug": "adobe-creative-cloud",
+  "name": "ادوبی کریتیو کلود",
+  "brand": "Adobe CC",
+  "category": "طراحی و ویدیو",
+  "tagline": "باندل کامل نرم‌افزارهای ادوبی مثل فتوشاپ و پریمیر",
+  "description": "کریتیو کلود باندل کامل نرم‌افزارهای ادوبی شامل فتوشاپ، ایلاستریتور، پریمیر و افترافکت است. پلن‌های یک تا دوازده ماهه برای یک یا دو دستگاه ارائه می‌شود.",
+  "image": "/products/adobe-creative-cloud.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 15,
+  "sourceUrl": "https://license-market.ir/product/Adobe-Creative-Cloud",
+  "plans": [
+   {
+    "label": "1 ماهه (All Apps) / تمام OS ها / آماده / 1 دستگاه",
+    "price": 2599000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "1 ماهه (All Apps) / تمام OS ها / آماده / 2 دستگاه",
+    "price": 4999000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "4 ماهه (All Apps) / تمام OS ها / آماده / 1 دستگاه",
+    "price": 6889000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "4 ماهه (All Apps) / تمام OS ها / آماده / 2 دستگاه",
+    "price": 10469000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "365 روزه (All Apps) / تمام OS ها / آماده / 1 دستگاه",
+    "price": 17709000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "365 روزه (All Apps) / تمام OS ها / آماده / 2 دستگاه",
+    "price": 26429000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "365 روزه (All Apps) / تمام OS ها / شارژ اکانت شما / 2 دستگاه",
+    "price": 27245000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "30 روزه (All Apps) / تمام OS ها / شارژ اکانت شخصی شما (2 دستگاه)",
+    "price": 2199000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "7 روزه (All Apps) / تمام OS ها / آماده با ارسال آنی⚡ (1 دستگاه)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "7 روزه (All Apps) / تمام OS ها / آماده با ارسال آنی⚡ (2 دستگاه)",
+    "price": 999000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "14 روزه (All Apps) / تمام OS ها / آماده با ارسال آنی⚡ (1 دستگاه)",
+    "price": 199000,
+    "note": "",
+    "sortOrder": 10
+   },
+   {
+    "label": "14 روزه (All Apps) / تمام OS ها / آماده با ارسال آنی⚡ (2 دستگاه)",
+    "price": 249000,
+    "note": "",
+    "sortOrder": 11
+   },
+   {
+    "label": "180 روزه (All Apps) / تمام OS ها / آماده با ارسال آنی⚡ (1 دستگاه)",
+    "price": 3959000,
+    "note": "",
+    "sortOrder": 12
+   },
+   {
+    "label": "180 روزه (All Apps) / تمام OS ها / آماده با ارسال آنی⚡ (2 دستگاه)",
+    "price": 6599000,
+    "note": "",
+    "sortOrder": 13
+   },
+   {
+    "label": "180 روزه (All Apps) / تمام OS ها / شارژ اکانت شخصی شما (2 دستگاه)",
+    "price": 7039000,
+    "note": "",
+    "sortOrder": 14
+   },
+   {
+    "label": "(انتخاب کنید) / شارژ اکانت شخصی شما (2 دستگاه)",
+    "price": 9900,
+    "note": "",
+    "sortOrder": 15
+   }
+  ]
+ },
+ {
+  "slug": "tradingview",
+  "name": "تریدینگ‌ویو",
+  "brand": "TradingView",
+  "category": "ابزار حرفه‌ای",
+  "tagline": "چارت‌ها، اندیکاتورها و هشدارهای لحظه‌ای بازار",
+  "description": "تریدینگ‌ویو محبوب‌ترین پلتفرم تحلیل تکنیکال با چارت‌های پیشرفته، اندیکاتورها و هشدارهای قیمتی است. پلن‌های Essential، Plus، Premium و Ultimate با دوره‌های مختلف ارائه می‌شود.",
+  "image": "/products/tradingview.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 16,
+  "sourceUrl": "https://license-market.ir/product/TradingView",
+  "plans": [
+   {
+    "label": "قانونی و اشتراکی (با ارسال آنی⚡) / 1 ماهه Premium غیر ترایال (با ضمانت)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "قانونی و اختصاصی / 1 ماهه Essential (Pro) غیر ترایال (با ضمانت)",
+    "price": 3659000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "قانونی و اختصاصی / 1 ماهه Plus غیر ترایال (با ضمانت)",
+    "price": 11659000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "قانونی و اختصاصی / 1 ماهه Premium غیر ترایال (با ضمانت)",
+    "price": 23109000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "قانونی و اختصاصی / 6 ماهه Plus غیر ترایال (با ضمانت)",
+    "price": 55099000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "قانونی و اختصاصی / 6 ماهه Premium غیر ترایال (با ضمانت)",
+    "price": 116969000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "قانونی و اختصاصی / 13 ماهه Essential (Pro) غیر ترایال (با ضمانت)",
+    "price": 55099000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "قانونی و اختصاصی / 12 ماهه Plus غیر ترایال (با ضمانت)",
+    "price": 117909000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "قانونی و اختصاصی / 12 ماهه Premium غیر ترایال (با ضمانت)",
+    "price": 229519000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "قانونی و اختصاصی / 2 ماهه Essential (Pro) غیر ترایال (با ضمانت)",
+    "price": 6329000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "قانونی و اختصاصی / 2 ماهه Plus غیر ترایال (با ضمانت)",
+    "price": 16659000,
+    "note": "",
+    "sortOrder": 10
+   },
+   {
+    "label": "قانونی و اختصاصی / 2 ماهه Premium غیر ترایال (با ضمانت)",
+    "price": 28059000,
+    "note": "",
+    "sortOrder": 11
+   },
+   {
+    "label": "قانونی و اختصاصی / 13 ماهه Ultimate غیر ترایال (با ضمانت)",
+    "price": 117289000,
+    "note": "",
+    "sortOrder": 12
+   }
+  ]
+ },
+ {
+  "slug": "duolingo-plus",
+  "name": "دولینگو پلاس",
+  "brand": "Duolingo",
+  "category": "آموزش",
+  "tagline": "یادگیری زبان بدون تبلیغ و با تمرین‌های نامحدود",
+  "description": "دولینگو پلاس یادگیری زبان را بدون تبلیغ، با قلب نامحدود و تمرین‌های شخصی‌سازی‌شده ممکن می‌کند. پلن‌های Plus و Max به‌صورت ماهانه و یکساله ارائه می‌شود.",
+  "image": "/products/duolingo-plus.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 17,
+  "sourceUrl": "https://license-market.ir/product/Duolingo-Plus",
+  "plans": [
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / Super Duolingo / یک ماهه (قابل تمدید)",
+    "price": 349000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / MAX (Super + AI) / یک ماهه (قابل تمدید)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / Super Duolingo / سه ماهه (قابل تمدید)",
+    "price": 799000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / MAX (Super + AI) / سه ماهه (قابل تمدید)",
+    "price": 1499000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / Super Duolingo / شش ماهه (قابل تمدید)",
+    "price": 1399000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / MAX (Super + AI) / شش ماهه (قابل تمدید)",
+    "price": 2499000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / Super Duolingo / یکساله (قابل تمدید)",
+    "price": 2199000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / MAX (Super + AI) / یکساله (قابل تمدید)",
+    "price": 4199000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / 1200 عدد جم",
+    "price": 1999000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / 3000 عدد جم",
+    "price": 3499000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "شارژ خودکار اکانت شما (بدون لاگین) / 6500 عدد جم",
+    "price": 6999000,
+    "note": "",
+    "sortOrder": 10
+   }
+  ]
+ },
+ {
+  "slug": "icloud",
+  "name": "آی‌کلاد پلاس",
+  "brand": "iCloud+",
+  "category": "اکانت و فضای ابری",
+  "tagline": "افزایش فضای ذخیره‌سازی و امکانات حریم خصوصی اپل",
+  "description": "آی‌کلاد پلاس فضای ذخیره‌سازی ابری اپل را افزایش می‌دهد و امکاناتی مثل Private Relay و دامنه‌ی ایمیل اختصاصی را اضافه می‌کند. اشتراک روی اپل آیدی شما فعال می‌شود.",
+  "image": "/products/icloud.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 18,
+  "sourceUrl": "https://license-market.ir/product/iCloud",
+  "plans": [
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اپل آیدی شما / iCloud Plus (50 GB)",
+    "price": 329000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اپل آیدی شما / iCloud Plus (50 GB)",
+    "price": 1499000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اپل آیدی شما / iCloud Plus (500 GB)",
+    "price": 1329000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اپل آیدی شما / iCloud Plus (500 GB)",
+    "price": 3659000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / شارژ اپل آیدی شما / iCloud Plus (2 TB)",
+    "price": 3999000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "سه ماهه (قابل تمدید) / شارژ اپل آیدی شما / iCloud Plus (2 TB)",
+    "price": 11329000,
+    "note": "",
+    "sortOrder": 5
+   }
+  ]
+ },
+ {
+  "slug": "google-drive",
+  "name": "گوگل درایو",
+  "brand": "Google Drive",
+  "category": "اکانت و فضای ابری",
+  "tagline": "افزایش فضای ذخیره‌سازی ابری گوگل",
+  "description": "گوگل درایو فضای ذخیره‌سازی امن برای فایل‌ها، عکس‌ها و پشتیبان‌گیری شما فراهم می‌کند. طرح‌های مختلف فضای ابری روی اکانت گوگل خودتان فعال می‌شود.",
+  "image": "/products/google-drive.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 19,
+  "sourceUrl": "https://license-market.ir/product/Google-Drive",
+  "plans": [
+   {
+    "label": "یک ماهه (شارژ جیمیل شما) / 30GB (Lite) / پرسونال",
+    "price": 669000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "یک ماهه (شارژ جیمیل شما) / 100GB (Basic) / پرسونال",
+    "price": 1165000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه (شارژ جیمیل شما) / 200GB (Standard) / پرسونال",
+    "price": 1665000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یک ماهه (شارژ جیمیل شما) / 400GB (AI Plus) / پرسونال",
+    "price": 2329000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "یک ماهه (شارژ جیمیل شما) / 2TB (AI Plus) / پرسونال",
+    "price": 3999000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "یک ماهه (شارژ جیمیل شما) / 5TB (AI Pro) / پرسونال",
+    "price": 7329000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "یکساله (شارژ جیمیل شما) / 30GB (Lite) / پرسونال",
+    "price": 3999000,
+    "note": "",
+    "sortOrder": 6
+   },
+   {
+    "label": "یکساله (شارژ جیمیل شما) / 100GB (Basic) / پرسونال",
+    "price": 7329000,
+    "note": "",
+    "sortOrder": 7
+   },
+   {
+    "label": "یکساله (شارژ جیمیل شما) / 200GB (Standard) / پرسونال",
+    "price": 10659000,
+    "note": "",
+    "sortOrder": 8
+   },
+   {
+    "label": "یکساله (شارژ جیمیل شما) / 400GB (AI Plus) / پرسونال",
+    "price": 17169000,
+    "note": "",
+    "sortOrder": 9
+   },
+   {
+    "label": "یکساله (شارژ جیمیل شما) / 2TB (AI Plus) / پرسونال",
+    "price": 32839000,
+    "note": "",
+    "sortOrder": 10
+   },
+   {
+    "label": "یکساله (شارژ جیمیل شما) / 5TB (AI Pro) / پرسونال",
+    "price": 65149000,
+    "note": "",
+    "sortOrder": 11
+   },
+   {
+    "label": "اکانت آماده و اختصاصی (پرسونال) / 2TB یکساله (One + AI - آفر ویژه)",
+    "price": 2999000,
+    "note": "",
+    "sortOrder": 12
+   }
+  ]
+ },
+ {
+  "slug": "skillshare",
+  "name": "اسکیل‌شیر",
+  "brand": "Skillshare",
+  "category": "آموزش",
+  "tagline": "دوره‌های خلاقانه و حرفه‌ای با دسترسی نامحدود",
+  "description": "اسکیل‌شیر هزاران دوره‌ی خلاقانه در زمینه‌ی طراحی، عکاسی، ویدیو و کسب‌وکار را با دسترسی نامحدود ارائه می‌دهد. پلن‌های یک ماهه تا یکساله قابل سفارش است.",
+  "image": "/products/skillshare.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 20,
+  "sourceUrl": "https://license-market.ir/product/SkillShare",
+  "plans": [
+   {
+    "label": "Premium / یک ماهه (پیش ساخته و اشتراکی)",
+    "price": 199000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "Premium / یک ماهه (فعال سازی روی اکانت شما)",
+    "price": 399000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "Premium / دو ماهه (فعال سازی روی اکانت شما)",
+    "price": 399000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "Premium / یکساله (فعال سازی روی اکانت شما)",
+    "price": 3899000,
+    "note": "",
+    "sortOrder": 3
+   }
+  ]
+ },
+ {
+  "slug": "inshot-pro",
+  "name": "اینشات پرو",
+  "brand": "InShot",
+  "category": "طراحی و ویدیو",
+  "tagline": "ویرایش ویدیو و عکس در موبایل بدون واترمارک",
+  "description": "اینشات پرو برای ویرایش سریع ویدیو و عکس در موبایل با خروجی بدون واترمارک و ابزارهای حرفه‌ای مناسب است. اشتراک یک‌ساله روی اکانت شخصی شما فعال می‌شود.",
+  "image": "/products/inshot-pro.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 21,
+  "sourceUrl": "https://license-market.ir/product/InShot-Pro",
+  "plans": [
+   {
+    "label": "یکساله (قابل تمدید) / قانونی و اختصاصی / iPadOS و iOS (آیفون و آیپد)",
+    "price": 499000,
+    "note": "",
+    "sortOrder": 0
+   }
+  ]
+ },
+ {
+  "slug": "captions",
+  "name": "کپشنز",
+  "brand": "Captions",
+  "category": "هوش مصنوعی",
+  "tagline": "ویرایش ویدیو و تولید زیرنویس با هوش مصنوعی",
+  "description": "کپشنز یک استودیوی ویرایش ویدیو مبتنی بر هوش مصنوعی است که زیرنویس خودکار، دوبله و جلوه‌های تصویری را در چند ثانیه آماده می‌کند. نسخه Pro و Max برای تمام سیستم‌عامل‌ها موجود است.",
+  "image": "/products/captions.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 22,
+  "sourceUrl": "https://license-market.ir/product/Captions",
+  "plans": [
+   {
+    "label": "یک ماهه Max (قابل تمدید) / پیش ساخته و اشتراکی (تمام OS ها)",
+    "price": 299000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "یک ماهه Pro (قابل تمدید) / شارژ اکانت شما (تمام OS ها)",
+    "price": 1409000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه Max (قابل تمدید) / پیش ساخته و اشتراکی (تمام OS ها)",
+    "price": 999000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یک ماهه Max (قابل تمدید) / شارژ اکانت شما (تمام OS ها)",
+    "price": 5499000,
+    "note": "",
+    "sortOrder": 3
+   }
+  ]
+ },
+ {
+  "slug": "gamma",
+  "name": "گاما",
+  "brand": "Gamma",
+  "category": "هوش مصنوعی",
+  "tagline": "ساخت ارائه، سند و سایت با هوش مصنوعی",
+  "description": "گاما با هوش مصنوعی از یک توضیح کوتاه، ارائه، سند و وب‌سایت حرفه‌ای می‌سازد. پلن‌های Plus، Pro و Ultra به‌صورت ماهانه و یکساله قابل تهیه است.",
+  "image": "/products/gamma.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 23,
+  "sourceUrl": "https://license-market.ir/product/Gamma",
+  "plans": [
+   {
+    "label": "یک ماهه (قابل تمدید) / Pro (اکانت اشتراکی با ارسال آنی⚡)",
+    "price": 619000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / Plus (شارژ قانونی اکانت شما)",
+    "price": 2665000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / Pro (شارژ قانونی اکانت شما)",
+    "price": 5999000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "یک ماهه (قابل تمدید) / Ultra (شارژ قانونی اکانت شما)",
+    "price": 31359000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "یکساله (قابل تمدید) / Plus (شارژ قانونی اکانت شما)",
+    "price": 25749000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "یکساله (قابل تمدید) / Pro (شارژ قانونی اکانت شما)",
+    "price": 55099000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "یکساله (قابل تمدید) / Ultra (شارژ قانونی اکانت شما)",
+    "price": 318399000,
+    "note": "",
+    "sortOrder": 6
+   }
+  ]
+ },
+ {
+  "slug": "quillbot",
+  "name": "کویل‌بات",
+  "brand": "QuillBot",
+  "category": "هوش مصنوعی",
+  "tagline": "بازنویسی، خلاصه‌سازی و بهبود متن با هوش مصنوعی",
+  "description": "کویل‌بات متن‌های انگلیسی را بازنویسی، خلاصه و روان‌سازی می‌کند و برای نگارش مقالات و ترجمه بسیار کاربردی است. پلن‌ها از یک ماهه تا یکساله قابل تمدید هستند.",
+  "image": "/products/quillbot.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 24,
+  "sourceUrl": "https://license-market.ir/product/QuillBot",
+  "plans": [
+   {
+    "label": "پیش ساخته و اشتراکی (تک کاربره) / یک ماهه (قابل تمدید)",
+    "price": 329000,
+    "note": "",
+    "sortOrder": 0
+   },
+   {
+    "label": "پیش ساخته و اشتراکی (تک کاربره) / سه ماهه (قابل تمدید)",
+    "price": 599000,
+    "note": "",
+    "sortOrder": 1
+   },
+   {
+    "label": "پیش ساخته و اشتراکی (تک کاربره) / شش ماهه (قابل تمدید)",
+    "price": 999000,
+    "note": "",
+    "sortOrder": 2
+   },
+   {
+    "label": "پیش ساخته و اشتراکی (تک کاربره) / یکساله (قابل تمدید)",
+    "price": 1665000,
+    "note": "",
+    "sortOrder": 3
+   },
+   {
+    "label": "پرداخت ارزی با اکانت شما (7 کاربره) / یک ماهه (قابل تمدید)",
+    "price": 4329000,
+    "note": "",
+    "sortOrder": 4
+   },
+   {
+    "label": "پرداخت ارزی با اکانت شما (7 کاربره) / شش ماهه (قابل تمدید)",
+    "price": 8329000,
+    "note": "",
+    "sortOrder": 5
+   },
+   {
+    "label": "پرداخت ارزی با اکانت شما (7 کاربره) / یکساله (قابل تمدید)",
+    "price": 16659000,
+    "note": "",
+    "sortOrder": 6
+   }
+  ]
+ },
+ {
+  "slug": "apple-id",
+  "name": "اپل آیدی",
+  "brand": "Apple ID",
+  "category": "اکانت و فضای ابری",
+  "tagline": "اکانت اپل با ایمیل اختصاصی برای دسترسی به سرویس‌ها",
+  "description": "اپل آیدی دروازه‌ی دسترسی به اپ‌استور، آیکلود و تمام سرویس‌های اپل است. اکانت با ایمیل اختصاصی و اطلاعات دلخواه شما ساخته می‌شود.",
+  "image": "/products/apple-id.png",
+  "badge": null,
+  "featured": false,
+  "sortOrder": 25,
+  "sourceUrl": "https://license-market.ir/product/Apple-ID",
+  "plans": [
+   {
+    "label": "آمریکا (iCloud فعال - تحویل آنی⚡️) / اختصاصی (با امکان تغییر به ایمیل شخصی)",
+    "price": 1499000,
+    "note": "",
+    "sortOrder": 0
+   }
+  ]
+ }
+]
