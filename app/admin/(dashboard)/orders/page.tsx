@@ -19,7 +19,7 @@ const STATUS_LABELS: Record<string, string> = {
 }
 
 const STATUS_STYLES: Record<string, string> = {
-  new: 'bg-gold/15 text-gold',
+  new: 'bg-accent/15 text-accent',
   paid: 'bg-brand text-brand-ink',
   done: 'bg-surface-2 text-foreground',
   canceled: 'bg-danger/10 text-danger',
@@ -116,7 +116,7 @@ export default async function AdminOrdersPage({ searchParams }: AdminOrdersPageP
                   id={`status-${order.id}`}
                   name="status"
                   defaultValue={order.status}
-                  className="rounded-xl border border-line px-3 py-2 text-sm outline-none transition focus:border-gold"
+                  className="rounded-xl border border-line px-3 py-2 text-sm outline-none transition focus:border-accent"
                 >
                   {Object.entries(STATUS_LABELS).map(([value, label]) => (
                     <option key={value} value={value}>

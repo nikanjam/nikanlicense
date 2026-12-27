@@ -46,7 +46,7 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
     <section
       aria-roledescription="اسلایدر"
       aria-label="پیشنهادهای نیکان لایسنس"
-      className="relative h-[430px] overflow-hidden rounded-3xl border border-line bg-hero-shade sm:h-[440px] lg:h-[500px]"
+      className="relative h-[440px] overflow-hidden rounded-[1.75rem] border border-line bg-hero-shade sm:h-[460px] lg:h-[520px]"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
       onFocus={() => setHovered(true)}
@@ -70,30 +70,30 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
               fill
               priority={index === 0}
               sizes="(min-width: 1152px) 1152px, 100vw"
-              className="object-cover object-[22%_50%] sm:object-center"
+              className="object-cover object-[16%_50%] sm:object-[34%_50%] lg:object-center"
             />
             <div
               className="absolute inset-0 sm:hidden"
               style={{
                 background:
-                  'linear-gradient(to top, rgba(6,17,15,0.97) 34%, rgba(6,17,15,0.74) 64%, rgba(6,17,15,0.32) 100%)',
+                  'linear-gradient(to top, rgba(5,7,15,0.96) 34%, rgba(5,7,15,0.72) 64%, rgba(5,7,15,0.22) 100%)',
               }}
             />
             <div
               className="absolute inset-0 hidden sm:block"
               style={{
                 background:
-                  'linear-gradient(to right, rgba(6,17,15,0) 28%, rgba(6,17,15,0.82) 62%, rgba(6,17,15,0.96) 100%)',
+                  'linear-gradient(to right, rgba(5,7,15,0) 26%, rgba(5,7,15,0.72) 58%, rgba(5,7,15,0.96) 100%)',
               }}
             />
 
-            <div className="relative z-20 flex h-full flex-col justify-end gap-3.5 p-5 pb-16 sm:max-w-[62%] sm:justify-center sm:gap-4 sm:p-10 sm:pb-10 lg:p-12">
+            <div className="relative z-20 flex h-full flex-col justify-end gap-3.5 p-5 pb-16 sm:max-w-[62%] sm:justify-center sm:gap-4 sm:p-12 sm:pb-10 lg:p-14">
               {banner.eyebrow && (
-                <span className="w-fit rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-semibold text-gold">
+                <span className="w-fit rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink">
                   {banner.eyebrow}
                 </span>
               )}
-              <h2 className="text-balance text-2xl font-extrabold leading-[1.4] text-hero-ink sm:text-3xl lg:text-[2.5rem]">
+              <h2 className="text-balance text-2xl font-extrabold leading-[1.4] text-hero-ink sm:text-3xl lg:text-[2.55rem]">
                 {banner.title}
               </h2>
               {banner.subtitle && (
@@ -104,7 +104,7 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
               <Link
                 href={banner.href}
                 tabIndex={isActive ? 0 : -1}
-                className="mt-1 inline-flex w-fit items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-bold text-gold-ink transition hover:bg-gold/90"
+                className="mt-1 inline-flex w-fit items-center gap-2 rounded-full bg-accent px-6 py-3 text-sm font-bold text-accent-ink transition hover:bg-accent/90"
               >
                 {banner.cta}
                 <ArrowLeft size={18} aria-hidden />
@@ -141,7 +141,7 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
             >
               <span
                 className={`block h-1.5 rounded-full transition-all ${
-                  index === active ? 'w-5 bg-gold' : 'w-1.5 bg-hero-ink/50 hover:bg-hero-ink/80'
+                  index === active ? 'w-5 bg-accent' : 'w-1.5 bg-hero-ink/50 hover:bg-hero-ink/80'
                 }`}
               />
             </button>

@@ -3,7 +3,7 @@ import { ConfirmSubmit } from '@/components/admin/confirm-submit'
 import type { AdminPlan } from '@/lib/queries'
 
 const inputClass =
-  'w-full rounded-xl border border-line px-3.5 py-2.5 text-sm outline-none transition focus:border-gold'
+  'w-full rounded-xl border border-line px-3.5 py-2.5 text-sm outline-none transition focus:border-accent'
 const labelClass = 'text-xs font-semibold text-muted'
 
 export function PlanForm({ productId, plan }: { productId: number; plan?: AdminPlan }) {
@@ -11,7 +11,7 @@ export function PlanForm({ productId, plan }: { productId: number; plan?: AdminP
     <form
       action={savePlan}
       className={`flex flex-col gap-4 rounded-2xl border p-4 sm:p-5 ${
-        plan ? 'border-line bg-surface' : 'border-gold/50 bg-gold/5'
+        plan ? 'border-line bg-surface' : 'border-accent/50 bg-accent/5'
       }`}
     >
       <input type="hidden" name="productId" value={productId} />
@@ -96,7 +96,7 @@ export function PlanForm({ productId, plan }: { productId: number; plan?: AdminP
             type="checkbox"
             name="active"
             defaultChecked={plan?.active ?? true}
-            className="size-4 accent-[var(--gold)]"
+            className="size-4 accent-[var(--accent)]"
           />
           پلن فعال است
         </label>

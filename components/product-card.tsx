@@ -8,22 +8,18 @@ export function ProductCard({ product }: { product: StoreProduct }) {
   return (
     <Link
       href={`/product/${product.slug}`}
-      className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition duration-300 hover:-translate-y-0.5 hover:border-gold/70"
+      className="group flex flex-col overflow-hidden rounded-2xl border border-line bg-surface transition duration-300 hover:-translate-y-1 hover:border-brand/50 hover:shadow-xl hover:shadow-hero-shade/15"
     >
-      <div className="relative aspect-square overflow-hidden bg-surface-2">
+      <div className="relative aspect-square overflow-hidden border-b border-line bg-hero-shade">
         <Image
           src={product.image}
           alt={`تصویر ${product.name}`}
           fill
           sizes="(min-width: 1280px) 270px, (min-width: 768px) 30vw, 45vw"
-          className="object-cover transition duration-500 group-hover:scale-[1.04]"
-        />
-        <span
-          aria-hidden
-          className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-surface to-transparent"
+          className="object-cover transition duration-500 group-hover:scale-[1.05]"
         />
         {product.badge && (
-          <span className="absolute start-3 top-3 rounded-full bg-gold px-2.5 py-1 text-xs font-bold text-gold-ink">
+          <span className="absolute start-3 top-3 rounded-full bg-accent px-2.5 py-1 text-xs font-bold text-accent-ink shadow-lg shadow-hero-shade/25">
             {product.badge}
           </span>
         )}
@@ -47,7 +43,7 @@ export function ProductCard({ product }: { product: StoreProduct }) {
           </div>
           <span
             aria-hidden
-            className="grid size-9 shrink-0 place-items-center rounded-full border border-line text-muted transition group-hover:border-gold group-hover:bg-gold group-hover:text-gold-ink"
+            className="grid size-9 shrink-0 place-items-center rounded-full bg-surface-2 text-foreground transition group-hover:bg-brand group-hover:text-brand-ink"
           >
             <ArrowLeft size={16} />
           </span>

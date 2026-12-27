@@ -61,7 +61,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
         <div className="mt-5 grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <div className="flex flex-col gap-5">
-            <div className="overflow-hidden rounded-3xl border border-line bg-surface-2">
+            <div className="overflow-hidden rounded-[1.75rem] border border-line bg-hero-shade">
               <div className="relative aspect-square">
                 <Image
                   src={product.image}
@@ -72,7 +72,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   className="object-cover"
                 />
                 {product.badge && (
-                  <span className="absolute start-4 top-4 rounded-full bg-gold px-3 py-1 text-xs font-bold text-gold-ink">
+                  <span className="absolute start-4 top-4 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink">
                     {product.badge}
                   </span>
                 )}
@@ -82,7 +82,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
             <ul className="flex flex-col gap-2.5 rounded-2xl border border-line bg-surface p-5">
               {HIGHLIGHTS.map((item) => (
                 <li key={item.text} className="flex items-center gap-2.5 text-sm">
-                  <item.icon size={18} className="shrink-0 text-gold" aria-hidden />
+                  <item.icon size={18} className="shrink-0 text-accent" aria-hidden />
                   {item.text}
                 </li>
               ))}

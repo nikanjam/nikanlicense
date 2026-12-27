@@ -50,7 +50,7 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
             </span>
           </div>
           {discountPercent !== null && (
-            <span className="num rounded-full bg-gold/15 px-3 py-1 text-xs font-bold text-gold">
+            <span className="num rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink">
               {formatNumber(discountPercent)}٪ تخفیف
             </span>
           )}
@@ -60,7 +60,7 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
           type="button"
           onClick={handleBuy}
           disabled={pending}
-          className="hidden w-full items-center justify-center gap-2 rounded-xl bg-gold px-6 py-4 text-base font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60 lg:inline-flex"
+          className="hidden w-full items-center justify-center gap-2 rounded-xl bg-accent px-6 py-4 text-base font-extrabold text-accent-ink transition hover:bg-accent/90 disabled:opacity-60 lg:inline-flex"
         >
           <ShoppingBag size={20} aria-hidden />
           {pending ? 'در حال افزودن...' : 'افزودن به سبد خرید'}
@@ -68,11 +68,11 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
 
         <div className="hidden flex-col gap-2 text-xs text-muted sm:flex-row sm:items-center sm:justify-between lg:flex">
           <span className="inline-flex items-center gap-1.5">
-            <Zap size={15} className="text-gold" aria-hidden />
+            <Zap size={15} className="text-accent" aria-hidden />
             تحویل آنی پس از تأیید سفارش
           </span>
           <span className="inline-flex items-center gap-1.5">
-            <ShieldCheck size={15} className="text-gold" aria-hidden />
+            <ShieldCheck size={15} className="text-accent" aria-hidden />
             ضمانت بازگشت وجه
           </span>
         </div>
@@ -93,10 +93,10 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
             return (
               <label
                 key={plan.id}
-                className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3.5 transition focus-within:ring-2 focus-within:ring-gold/50 focus-within:ring-offset-2 focus-within:ring-offset-background ${
+                className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3.5 transition focus-within:ring-2 focus-within:ring-brand/50 focus-within:ring-offset-2 focus-within:ring-offset-background ${
                   isSelected
-                    ? 'border-gold bg-gold/10'
-                    : 'border-line bg-surface hover:border-gold/60'
+                    ? 'border-brand bg-brand/5'
+                    : 'border-line bg-surface hover:border-brand/60'
                 }`}
               >
                 <input
@@ -110,10 +110,10 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
                 <span
                   aria-hidden
                   className={`mt-1 grid size-5 shrink-0 place-items-center rounded-full border-2 transition ${
-                    isSelected ? 'border-gold' : 'border-line'
+                    isSelected ? 'border-brand' : 'border-line'
                   }`}
                 >
-                  {isSelected && <span className="size-2.5 rounded-full bg-gold" />}
+                  {isSelected && <span className="size-2.5 rounded-full bg-brand" />}
                 </span>
 
                 <span className="flex flex-1 flex-col gap-1">
@@ -150,7 +150,7 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
           type="button"
           onClick={handleBuy}
           disabled={pending}
-          className="inline-flex items-center justify-center gap-2 rounded-xl bg-gold px-5 py-3 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90 disabled:opacity-60"
         >
           <ShoppingBag size={18} aria-hidden />
           {pending ? 'در حال افزودن...' : 'افزودن به سبد'}

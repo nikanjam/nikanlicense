@@ -39,7 +39,7 @@ export default async function CheckoutSuccessPage({ searchParams }: SuccessPageP
         className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-5 py-16"
       >
         <div className="flex w-full flex-col items-center gap-5 rounded-3xl border border-line bg-surface p-8 text-center sm:p-12">
-          <span className="grid size-16 place-items-center rounded-2xl bg-gold/15 text-gold">
+          <span className="grid size-16 place-items-center rounded-2xl bg-accent/15 text-accent">
             <CheckCircle2 size={32} aria-hidden />
           </span>
 
@@ -65,7 +65,7 @@ export default async function CheckoutSuccessPage({ searchParams }: SuccessPageP
 
           <Link
             href="/"
-            className="mt-2 inline-flex items-center gap-2 rounded-xl bg-gold px-6 py-3 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90"
+            className="mt-2 inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90"
           >
             بازگشت به فروشگاه
           </Link>

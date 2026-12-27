@@ -30,7 +30,7 @@ export function MobileNav() {
         aria-expanded={open}
         aria-controls="mobile-nav-panel"
         aria-label={open ? 'بستن منو' : 'باز کردن منو'}
-        className="grid size-11 place-items-center rounded-full border border-line bg-surface text-foreground transition hover:border-gold"
+        className="grid size-11 place-items-center rounded-full border border-line bg-surface text-foreground transition hover:border-brand/60"
       >
         {open ? <X size={20} aria-hidden /> : <Menu size={20} aria-hidden />}
       </button>

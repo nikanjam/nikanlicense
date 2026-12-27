@@ -23,7 +23,7 @@ export default async function AdminLoginPage() {
     <main className="grid min-h-screen place-items-center px-5 py-12">
       <div className="flex w-full max-w-sm flex-col gap-6 rounded-3xl border border-line bg-surface p-6 sm:p-8">
         <div className="flex flex-col gap-2">
-          <span className="grid size-11 place-items-center rounded-xl bg-brand text-lg font-black text-gold">
+          <span className="grid size-11 place-items-center rounded-xl bg-brand text-lg font-black text-brand-ink">
             ن
           </span>
           <h1 className="text-xl font-extrabold">

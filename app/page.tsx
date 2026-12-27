@@ -84,7 +84,7 @@ export default async function HomePage() {
               key={item.title}
               className="flex items-center gap-2.5 rounded-2xl border border-line bg-surface p-3 sm:gap-3 sm:p-4"
             >
-              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gold/15 text-gold">
+              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-accent/15 text-accent">
                 <item.icon size={18} aria-hidden />
               </span>
               <span className="flex flex-col gap-0.5">
@@ -98,6 +98,7 @@ export default async function HomePage() {
         <section id="products" className="scroll-mt-24 pt-16" aria-labelledby="products-title">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex flex-col gap-1.5">
+              <span className="text-xs font-bold tracking-wide text-accent">فروشگاه نیکان</span>
               <h2 id="products-title" className="text-balance text-2xl font-extrabold sm:text-3xl">
                 پرفروش‌ترین اشتراک‌ها
               </h2>
@@ -114,7 +115,11 @@ export default async function HomePage() {
         </section>
 
         <section id="how" className="scroll-mt-24 pt-20" aria-labelledby="how-title">
-          <h2 id="how-title" className="text-balance text-2xl font-extrabold sm:text-3xl">
+          <span className="text-xs font-bold tracking-wide text-accent">راهنمای خرید</span>
+          <h2
+            id="how-title"
+            className="mt-1.5 text-balance text-2xl font-extrabold sm:text-3xl"
+          >
             خرید در سه قدم
           </h2>
           <ol className="mt-6 grid gap-4 md:grid-cols-3">
@@ -123,7 +128,7 @@ export default async function HomePage() {
                 key={step.title}
                 className="relative flex flex-col gap-3 rounded-2xl border border-line bg-surface p-6"
               >
-                <span className="num grid size-10 place-items-center rounded-full bg-brand text-sm font-extrabold text-gold">
+                <span className="num grid size-10 place-items-center rounded-xl bg-brand text-sm font-extrabold text-brand-ink shadow-lg shadow-brand/25">
                   {formatNumber(index + 1)}
                 </span>
                 <h3 className="text-lg font-bold">{step.title}</h3>
@@ -134,21 +139,25 @@ export default async function HomePage() {
         </section>
 
         <section id="faq" className="scroll-mt-24 pt-20" aria-labelledby="faq-title">
-          <h2 id="faq-title" className="text-balance text-2xl font-extrabold sm:text-3xl">
+          <span className="text-xs font-bold tracking-wide text-accent">پرسش و پاسخ</span>
+          <h2
+            id="faq-title"
+            className="mt-1.5 text-balance text-2xl font-extrabold sm:text-3xl"
+          >
             سوال‌های پرتکرار
           </h2>
           <div className="mt-6 flex flex-col gap-3">
             {FAQS.map((faq) => (
               <details
                 key={faq.question}
-                className="group rounded-2xl border border-line bg-surface px-5 py-4 open:border-gold/60"
+                className="group rounded-2xl border border-line bg-surface px-5 py-4 transition open:border-brand/60"
               >
                 <summary className="cursor-pointer list-none text-sm font-bold marker:hidden">
                   <span className="flex items-center justify-between gap-4">
                     {faq.question}
                     <span
                       aria-hidden
-                      className="text-lg leading-none text-gold transition group-open:rotate-45"
+                      className="grid size-7 shrink-0 place-items-center rounded-full bg-surface-2 text-base leading-none text-muted transition group-open:rotate-45 group-open:bg-accent group-open:text-accent-ink"
                     >
                       +
                     </span>

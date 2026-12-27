@@ -37,7 +37,7 @@ export default async function CartPage() {
             </div>
             <Link
               href="/#products"
-              className="inline-flex items-center gap-2 rounded-xl bg-gold px-6 py-3 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90"
+              className="inline-flex items-center gap-2 rounded-xl bg-accent px-6 py-3 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90"
             >
               دیدن محصولات
               <ArrowLeft size={18} aria-hidden />

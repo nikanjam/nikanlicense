@@ -1,36 +1,38 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f6f2e8;
-  --surface: #fffdf8;
-  --surface-2: #ece5d5;
-  --ink: #10201d;
-  --muted: #5b6a64;
-  --line: #ded6c4;
-  --brand: #0f3d38;
-  --brand-ink: #f6f2e8;
-  --gold: #d9a441;
-  --gold-ink: #1c1507;
-  --danger: #a8321f;
-  --ring: #0f3d38;
-  --hero-shade: #06110f;
-  --hero-ink: #f6f2e8;
+  --paper: #f4f6fb;
+  --surface: #ffffff;
+  --surface-2: #e9edf6;
+  --ink: #0b1120;
+  --muted: #5a6780;
+  --line: #dde3ef;
+  --brand: #2f4bff;
+  --brand-ink: #ffffff;
+  --accent: #c2410c;
+  --accent-ink: #ffffff;
+  --danger: #c62a1b;
+  --ring: #2f4bff;
+  --hero-shade: #05070f;
+  --hero-ink: #f5f7ff;
+  --dot: rgba(11, 17, 32, 0.08);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0a1a18;
-    --surface: #10231f;
-    --surface-2: #17302b;
-    --ink: #f3eee2;
-    --muted: #9db2ab;
-    --line: #1f3b35;
-    --brand: #1c4a43;
-    --brand-ink: #f3eee2;
-    --gold: #e6b450;
-    --gold-ink: #1c1507;
-    --danger: #e0715c;
-    --ring: #e6b450;
+    --paper: #080b14;
+    --surface: #101623;
+    --surface-2: #1a2334;
+    --ink: #eef2fb;
+    --muted: #93a0ba;
+    --line: #1f2a40;
+    --brand: #3d5cff;
+    --brand-ink: #ffffff;
+    --accent: #ff8a3d;
+    --accent-ink: #1b0a02;
+    --danger: #ff6b5e;
+    --ring: #ff9a55;
+    --dot: rgba(238, 242, 251, 0.06);
   }
 }
 
@@ -43,8 +45,8 @@
   --color-line: var(--line);
   --color-brand: var(--brand);
   --color-brand-ink: var(--brand-ink);
-  --color-gold: var(--gold);
-  --color-gold-ink: var(--gold-ink);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
   --color-danger: var(--danger);
   --color-ring: var(--ring);
   --color-hero-shade: var(--hero-shade);
@@ -53,7 +55,7 @@
   --font-sans: var(--font-vazirmatn), system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 
-  --radius: 1rem;
+  --radius: 0.875rem;
 }
 
 @layer base {
@@ -63,13 +65,15 @@
 
   body {
     background-color: var(--color-background);
+    background-image: radial-gradient(var(--dot) 1px, transparent 1px);
+    background-size: 22px 22px;
     color: var(--color-foreground);
     line-height: 1.7;
   }
 
   ::selection {
-    background-color: var(--color-gold);
-    color: var(--color-gold-ink);
+    background-color: var(--color-accent);
+    color: var(--color-accent-ink);
   }
 
   :focus-visible {

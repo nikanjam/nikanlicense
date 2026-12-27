@@ -4,7 +4,7 @@ import { ConfirmSubmit } from '@/components/admin/confirm-submit'
 import type { Banner } from '@/lib/queries'
 
 const inputClass =
-  'w-full rounded-xl border border-line px-3.5 py-2.5 text-sm outline-none transition focus:border-gold'
+  'w-full rounded-xl border border-line px-3.5 py-2.5 text-sm outline-none transition focus:border-accent'
 const labelClass = 'text-xs font-semibold text-muted'
 
 export function BannerForm({ banner }: { banner?: Banner }) {
@@ -14,7 +14,7 @@ export function BannerForm({ banner }: { banner?: Banner }) {
     <form
       action={saveBanner}
       className={`flex flex-col gap-4 rounded-2xl border p-4 sm:p-5 ${
-        banner ? 'border-line bg-surface' : 'border-gold/50 bg-gold/5'
+        banner ? 'border-line bg-surface' : 'border-accent/50 bg-accent/5'
       }`}
     >
       {banner && <input type="hidden" name="id" value={banner.id} />}
@@ -114,7 +114,7 @@ export function BannerForm({ banner }: { banner?: Banner }) {
             type="checkbox"
             name="active"
             defaultChecked={banner?.active ?? true}
-            className="size-4 accent-[var(--gold)]"
+            className="size-4 accent-[var(--accent)]"
           />
           بنر فعال است
         </label>

@@ -14,7 +14,7 @@ export default async function AdminDashboardLayout({
       <header className="sticky top-0 z-40 border-b border-line bg-surface/90 backdrop-blur-md">
         <div className="mx-auto flex min-h-16 w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-3">
           <Link href="/admin" className="text-base font-extrabold">
-            نیکان <span className="text-gold">ادمین</span>
+            نیکان <span className="text-accent">ادمین</span>
           </Link>
 
           <nav aria-label="ناوبری مدیریت" className="flex items-center gap-5 text-sm text-muted">

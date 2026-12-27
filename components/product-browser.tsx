@@ -45,8 +45,8 @@ export function ProductBrowser({ products }: { products: StoreProduct[] }) {
               onClick={() => setCategory(item)}
               className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                 category === item
-                  ? 'border-brand bg-brand text-brand-ink'
-                  : 'border-line bg-surface text-muted hover:border-gold hover:text-foreground'
+                  ? 'border-brand bg-brand text-brand-ink shadow-lg shadow-brand/25'
+                  : 'border-line bg-surface/80 text-muted hover:border-brand/60 hover:text-foreground'
               }`}
             >
               {item}
@@ -66,7 +66,7 @@ export function ProductBrowser({ products }: { products: StoreProduct[] }) {
             value={query}
             onChange={(event) => setQuery(event.target.value)}
             placeholder="جستجو بین محصولات..."
-            className="w-full rounded-full border border-line bg-surface py-2.5 pe-10 ps-4 text-sm outline-none transition placeholder:text-muted focus:border-gold"
+            className="w-full rounded-full border border-line bg-surface py-2.5 pe-10 ps-4 text-sm outline-none transition placeholder:text-muted focus:border-brand"
           />
         </label>
       </div>
@@ -81,7 +81,7 @@ export function ProductBrowser({ products }: { products: StoreProduct[] }) {
           <button
             type="button"
             onClick={resetFilters}
-            className="inline-flex items-center gap-1 rounded-full border border-line px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-gold hover:text-foreground"
+            className="inline-flex items-center gap-1 rounded-full border border-line px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-brand/60 hover:text-foreground"
           >
             <X size={14} aria-hidden />
             حذف فیلترها

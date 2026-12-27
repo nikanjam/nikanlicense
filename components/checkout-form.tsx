@@ -25,7 +25,7 @@ export function CheckoutForm() {
           maxLength={80}
           autoComplete="name"
           placeholder="مثلاً علی رضایی"
-          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
+          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-brand"
         />
       </div>
 
@@ -40,7 +40,7 @@ export function CheckoutForm() {
           minLength={6}
           maxLength={120}
           placeholder="۰۹۱۲۳۴۵۶۷۸۹ یا @username"
-          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
+          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-brand"
         />
         <span className="text-xs text-muted">
           اطلاعات تحویل اشتراک از همین راه برای شما ارسال می‌شود.
@@ -57,7 +57,7 @@ export function CheckoutForm() {
           rows={3}
           maxLength={500}
           placeholder="مثلاً ایمیل حسابی که می‌خواهید روی آن فعال شود"
-          className="w-full resize-y rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
+          className="w-full resize-y rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-brand"
         />
       </div>
 
@@ -70,7 +70,7 @@ export function CheckoutForm() {
       <button
         type="submit"
         disabled={pending}
-        className="inline-flex items-center justify-center gap-2 rounded-xl bg-gold px-6 py-4 text-base font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60"
+        className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-4 text-base font-extrabold text-accent-ink transition hover:bg-accent/90 disabled:opacity-60"
       >
         {pending ? (
           <Loader2 size={20} className="animate-spin" aria-hidden />

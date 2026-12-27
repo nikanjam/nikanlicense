@@ -51,7 +51,7 @@ export default async function AdminProductPage({ params, searchParams }: AdminPr
 
         <Link
           href={`/product/${product.slug}`}
-          className="inline-flex items-center gap-2 rounded-xl border border-line px-4 py-2.5 text-xs font-semibold transition hover:border-gold hover:text-gold"
+          className="inline-flex items-center gap-2 rounded-xl border border-line px-4 py-2.5 text-xs font-semibold transition hover:border-accent hover:text-accent"
         >
           <ExternalLink size={15} aria-hidden />
           مشاهده در فروشگاه

@@ -54,7 +54,7 @@ export function AdminLoginForm({ mode }: LoginFormProps) {
             name="name"
             maxLength={80}
             placeholder="مثلاً نیکان"
-            className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
+            className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-accent"
           />
         </div>
       )}
@@ -70,7 +70,7 @@ export function AdminLoginForm({ mode }: LoginFormProps) {
           required
           autoComplete="email"
           dir="ltr"
-          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
+          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-accent"
         />
       </div>
 
@@ -86,7 +86,7 @@ export function AdminLoginForm({ mode }: LoginFormProps) {
           minLength={8}
           autoComplete={mode === 'setup' ? 'new-password' : 'current-password'}
           dir="ltr"
-          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
+          className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-accent"
         />
         {mode === 'setup' && (
           <span className="text-xs text-muted">حداقل ۸ کاراکتر. این حساب فقط یک بار ساخته می‌شود.</span>
@@ -102,7 +102,7 @@ export function AdminLoginForm({ mode }: LoginFormProps) {
       <button
         type="submit"
         disabled={pending}
-        className="inline-flex items-center justify-center gap-2 rounded-xl bg-gold px-6 py-3.5 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60"
+        className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90 disabled:opacity-60"
       >
         {pending ? (
           <Loader2 size={18} className="animate-spin" aria-hidden />

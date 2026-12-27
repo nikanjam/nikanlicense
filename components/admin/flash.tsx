@@ -8,7 +8,7 @@ export function AdminFlash({ saved, error }: { saved?: string | null; error?: st
   }
   if (saved) {
     return (
-      <p role="status" className="rounded-xl bg-gold/15 px-4 py-3 text-sm font-semibold text-gold">
+      <p role="status" className="rounded-xl bg-accent/15 px-4 py-3 text-sm font-semibold text-accent">
         تغییرات با موفقیت ذخیره شد.
       </p>
     )

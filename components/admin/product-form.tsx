@@ -3,7 +3,7 @@ import { saveProduct } from '@/app/actions/admin'
 import type { AdminProduct } from '@/lib/queries'
 
 const inputClass =
-  'w-full rounded-xl border border-line px-3.5 py-2.5 text-sm outline-none transition focus:border-gold'
+  'w-full rounded-xl border border-line px-3.5 py-2.5 text-sm outline-none transition focus:border-accent'
 const labelClass = 'text-xs font-semibold text-muted'
 
 export function ProductForm({ product }: { product?: AdminProduct }) {
@@ -145,11 +145,11 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
 
         <div className="flex flex-wrap items-center gap-6 sm:col-span-2">
           <label className="inline-flex items-center gap-2 text-sm">
-            <input type="checkbox" name="active" defaultChecked={product?.active ?? true} className="size-4 accent-[var(--gold)]" />
+            <input type="checkbox" name="active" defaultChecked={product?.active ?? true} className="size-4 accent-[var(--accent)]" />
             فعال (نمایش در فروشگاه)
           </label>
           <label className="inline-flex items-center gap-2 text-sm">
-            <input type="checkbox" name="featured" defaultChecked={product?.featured ?? false} className="size-4 accent-[var(--gold)]" />
+            <input type="checkbox" name="featured" defaultChecked={product?.featured ?? false} className="size-4 accent-[var(--accent)]" />
             منتخب
           </label>
         </div>
@@ -158,7 +158,7 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
       <div className="flex items-center gap-3">
         <button
           type="submit"
-          className="rounded-xl bg-gold px-6 py-3 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90"
+          className="rounded-xl bg-accent px-6 py-3 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90"
         >
           ذخیره محصول
         </button>

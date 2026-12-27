@@ -34,7 +34,7 @@ export default async function AdminHomePage({ searchParams }: AdminHomeProps) {
         </div>
         <Link
           href="/admin/products/new"
-          className="inline-flex items-center gap-2 rounded-xl bg-gold px-5 py-3 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90"
+          className="inline-flex items-center gap-2 rounded-xl bg-accent px-5 py-3 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90"
         >
           <Plus size={18} aria-hidden />
           افزودن محصول
@@ -96,7 +96,7 @@ export default async function AdminHomePage({ searchParams }: AdminHomeProps) {
                   <span
                     className={`inline-flex rounded-full px-2.5 py-1 text-xs font-bold ${
                       product.active
-                        ? 'bg-gold/15 text-gold'
+                        ? 'bg-accent/15 text-accent'
                         : 'bg-surface-2 text-muted'
                     }`}
                   >
@@ -107,13 +107,13 @@ export default async function AdminHomePage({ searchParams }: AdminHomeProps) {
                   <div className="flex items-center gap-2">
                     <Link
                       href={`/admin/products/${product.id}`}
-                      className="rounded-lg border border-line px-3 py-1.5 text-xs font-semibold transition hover:border-gold hover:text-gold"
+                      className="rounded-lg border border-line px-3 py-1.5 text-xs font-semibold transition hover:border-accent hover:text-accent"
                     >
                       ویرایش
                     </Link>
                     <Link
                       href={`/product/${product.slug}`}
-                      className="rounded-lg border border-line px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-gold hover:text-gold"
+                      className="rounded-lg border border-line px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-accent hover:text-accent"
                     >
                       مشاهده
                     </Link>

@@ -56,7 +56,7 @@ export function CartView({ lines }: { lines: CartLineDetail[] }) {
                 <div className="flex min-w-0 flex-col gap-1">
                   <Link
                     href={`/product/${line.productSlug}`}
-                    className="text-sm font-bold transition hover:text-gold sm:text-base"
+                    className="text-sm font-bold transition hover:text-accent sm:text-base"
                   >
                     {line.productName}
                   </Link>
@@ -141,7 +141,7 @@ export function CartView({ lines }: { lines: CartLineDetail[] }) {
         {available.length > 0 ? (
           <Link
             href="/checkout"
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-gold px-6 py-3.5 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90"
+            className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-extrabold text-accent-ink transition hover:bg-accent/90"
           >
             ادامه و ثبت سفارش
             <ArrowLeft size={18} aria-hidden />
