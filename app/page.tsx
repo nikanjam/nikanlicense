@@ -1,4 +1,5 @@
 import { Clock, Headphones, ShieldCheck, Wallet } from 'lucide-react'
+import { CanvaSpotlight } from '@/components/canva-spotlight'
 import { HeroCarousel } from '@/components/hero-carousel'
 import { ProductBrowser } from '@/components/product-browser'
 import { SiteFooter } from '@/components/site-footer'
@@ -56,6 +57,7 @@ const FAQS = [
 export default async function HomePage() {
   const [banners, products] = await Promise.all([getActiveBanners(), getStoreProducts()])
   const categories = new Set(products.map((product) => product.category))
+  const canva = products.find((product) => product.slug === 'canva-pro')
 
   const faqJsonLd = {
     '@context': 'https://schema.org',
@@ -94,6 +96,8 @@ export default async function HomePage() {
             </div>
           ))}
         </section>
+
+        {canva && <CanvaSpotlight product={canva} />}
 
         <section id="products" className="scroll-mt-24 pt-16" aria-labelledby="products-title">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">

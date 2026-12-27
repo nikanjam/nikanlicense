@@ -29,13 +29,19 @@ export const viewport: Viewport = {
   ],
 }
 
+const themeInitScript = `(function(){try{var stored=localStorage.getItem('nikan-theme');if(stored==='light'||stored==='dark'){document.documentElement.dataset.theme=stored;return}}catch(error){}document.documentElement.dataset.theme=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})()`
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="fa"
       dir="rtl"
+      suppressHydrationWarning
       className={`${vazirmatn.variable} ${jetbrains.variable} bg-background`}
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body className="font-sans antialiased">
         <a
           href="#main-content"

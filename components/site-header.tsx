@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { ShoppingBag } from 'lucide-react'
 import { MobileNav } from '@/components/mobile-nav'
+import { ThemeToggle } from '@/components/theme-toggle'
 import { readCart } from '@/lib/cart'
 
 export async function SiteHeader() {
@@ -47,6 +48,7 @@ export async function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <Link
             href="/cart"
             aria-label={`سبد خرید، ${count} قلم`}

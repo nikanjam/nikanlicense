@@ -7,6 +7,15 @@ const catalog = JSON.parse(
 
 const banners = [
   {
+    eyebrow: 'پیشنهاد ویژه',
+    title: 'کانوا پرو؛ طراحی، ویدیو و هوش مصنوعی',
+    subtitle:
+      'قالب‌های آماده، حذف پس‌زمینه و ساخت ویدیو با کانوا پرو؛ فعال‌سازی روی اکانت شخصی خودت از ۱۷۹ هزار تومان.',
+    image: '/banners/hero-canva.webp',
+    href: '/product/canva-pro',
+    cta: 'خرید کانوا پرو',
+  },
+  {
     eyebrow: 'پرفروش‌ترین‌های این ماه',
     title: 'اشتراک‌های اورجینال، تحویل در چند دقیقه',
     subtitle:
@@ -22,14 +31,6 @@ const banners = [
     image: '/banners/hero-media.webp',
     href: '/product/spotify-premium',
     cta: 'مشاهده اسپاتیفای',
-  },
-  {
-    eyebrow: 'ابزار حرفه‌ای کار',
-    title: 'کانوا، تریدینگ‌ویو و مایکروسافت ۳۶۵',
-    subtitle: 'ابزارهای روزمره‌ی طراحی و کار با قیمت مناسب و فعال‌سازی قانونی.',
-    image: '/banners/hero-work.webp',
-    href: '/product/canva-pro',
-    cta: 'مشاهده کانوا پرو',
   },
 ]
 

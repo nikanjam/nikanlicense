@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { SignOutButton } from '@/components/admin/sign-out-button'
+import { ThemeToggle } from '@/components/theme-toggle'
 import { requireAdmin } from '@/lib/session'
 
 export default async function AdminDashboardLayout({
@@ -36,6 +37,7 @@ export default async function AdminDashboardLayout({
             <span className="hidden text-xs text-muted sm:inline" dir="ltr">
               {user.email}
             </span>
+            <ThemeToggle compact />
             <SignOutButton />
           </div>
         </div>
