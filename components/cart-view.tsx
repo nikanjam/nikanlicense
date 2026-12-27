@@ -40,14 +40,14 @@ export function CartView({ lines }: { lines: CartLineDetail[] }) {
           >
             <Link
               href={`/product/${line.productSlug}`}
-              className="relative size-20 shrink-0 overflow-hidden rounded-xl bg-surface-2 sm:size-24"
+              className="relative size-20 shrink-0 overflow-hidden rounded-xl bg-hero-shade sm:size-24"
             >
               <Image
                 src={line.productImage}
                 alt={line.productName}
                 fill
                 sizes="96px"
-                className="object-cover"
+                className="object-contain p-2.5"
               />
             </Link>
 

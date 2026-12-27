@@ -73,6 +73,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <div className="flex flex-col gap-5">
             <div className="relative overflow-hidden rounded-[1.75rem] border border-line bg-hero-shade">
               <div className="stage-grid pointer-events-none absolute inset-0 opacity-60" />
+              <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_45%,rgba(61,92,255,0.32),transparent_65%)]" />
               <div className="relative aspect-square">
                 <Image
                   src={product.image}
@@ -80,7 +81,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   fill
                   priority
                   sizes="(min-width: 1024px) 540px, 100vw"
-                  className="object-cover"
+                  className="object-contain p-12 drop-shadow-[0_30px_40px_rgba(5,7,15,0.55)] sm:p-16"
                 />
                 {product.badge && (
                   <span className="absolute start-4 top-4 inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink shadow-lg shadow-hero-shade/30">

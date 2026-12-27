@@ -16,30 +16,15 @@ export function ProductCard({ product, index = 0 }: ProductCardProps) {
       style={{ animationDelay: `${Math.min(index, 7) * 55}ms` }}
       className="product-card card-enter group relative flex flex-col rounded-[1.55rem] border border-line bg-surface outline-none hover:z-20 hover:border-brand/60 focus-visible:z-20 focus-visible:border-brand"
     >
-      <div className="relative rounded-t-[1.55rem] px-4 pb-6 pt-5">
-        <div
-          aria-hidden
-          className="stage-grid absolute inset-0 overflow-hidden rounded-t-[1.55rem] bg-hero-shade"
-        >
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_40%,rgba(61,92,255,0.3),transparent_65%)] opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
-          <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-l from-transparent via-hero-ink/15 to-transparent" />
-        </div>
-
-        <span
-          aria-hidden
-          className="pointer-events-none absolute left-1/2 top-1/2 aspect-square w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-[1.7rem] border border-dashed border-hero-ink/20 transition-colors duration-300 group-hover:border-accent/70"
-        />
-
-        <div className="relative z-10 mx-auto aspect-square w-[64%]">
-          <div className="product-tile size-full overflow-hidden rounded-[1.35rem]">
-            <Image
-              src={product.image}
-              alt=""
-              fill
-              sizes="(min-width: 1280px) 200px, (min-width: 768px) 28vw, 36vw"
-              className="object-cover"
-            />
-          </div>
+      <div className="relative px-5 pb-5 pt-7">
+        <div className="product-tile relative z-10 mx-auto aspect-square w-[62%]">
+          <Image
+            src={product.image}
+            alt=""
+            fill
+            sizes="(min-width: 1280px) 200px, (min-width: 768px) 28vw, 36vw"
+            className="object-contain"
+          />
         </div>
 
         {product.badge && (

@@ -49,13 +49,14 @@ export function CanvaSpotlight({ product }: { product: StoreProduct }) {
           </div>
         </div>
 
-        <div className="relative order-first min-h-56 sm:order-none">
+        <div className="relative order-first min-h-64 sm:order-none">
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_50%,rgba(61,92,255,0.32),transparent_65%)]" />
           <Image
             src={product.image}
             alt=""
             fill
             sizes="(min-width: 640px) 48vw, 100vw"
-            className="object-cover object-center"
+            className="object-contain p-8 drop-shadow-[0_26px_36px_rgba(5,7,15,0.55)] sm:p-10"
           />
           <div
             className="absolute inset-0"

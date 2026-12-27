@@ -75,8 +75,8 @@ export default async function AdminHomePage({ searchParams }: AdminHomeProps) {
               <tr key={product.id}>
                 <td className="px-4 py-3">
                   <div className="flex items-center gap-3">
-                    <span className="relative block size-11 shrink-0 overflow-hidden rounded-lg bg-surface-2">
-                      <Image src={product.image} alt="" fill sizes="44px" className="object-cover" />
+                    <span className="relative block size-11 shrink-0 overflow-hidden rounded-lg bg-hero-shade">
+                      <Image src={product.image} alt="" fill sizes="44px" className="object-contain p-1.5" />
                     </span>
                     <div className="flex flex-col gap-0.5">
                       <span className="font-bold">{product.name}</span>

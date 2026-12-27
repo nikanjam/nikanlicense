@@ -105,8 +105,8 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
               className={inputClass}
             />
             {product?.image && (
-              <span className="relative block size-16 shrink-0 overflow-hidden rounded-xl border border-line bg-surface-2">
-                <Image src={product.image} alt="" fill sizes="64px" className="object-cover" />
+              <span className="relative block size-16 shrink-0 overflow-hidden rounded-xl border border-line bg-hero-shade">
+                <Image src={product.image} alt="" fill sizes="64px" className="object-contain p-2" />
               </span>
             )}
           </div>
