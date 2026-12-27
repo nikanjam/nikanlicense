@@ -61,7 +61,7 @@ export default async function AdminOrdersPage({ searchParams }: AdminOrdersPageP
                       {order.code}
                     </span>
                     <span
-                      className={`rounded-full px-2.5 py-1 text-[11px] font-bold ${
+                      className={`rounded-full px-2.5 py-1 text-xs font-bold ${
                         STATUS_STYLES[order.status] ?? 'bg-surface-2 text-muted'
                       }`}
                     >

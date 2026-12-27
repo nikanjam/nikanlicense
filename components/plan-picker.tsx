@@ -33,17 +33,67 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
     })
   }
 
+  const discountPercent =
+    selected.oldPrice && selected.oldPrice > selected.price
+      ? Math.round((1 - selected.price / selected.oldPrice) * 100)
+      : null
+
   return (
     <div className="flex flex-col gap-5">
+      <div className="z-10 flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5 lg:sticky lg:top-24 lg:shadow-xl lg:shadow-hero-shade/15">
+        <div className="flex items-end justify-between gap-3">
+          <div className="flex flex-col gap-1">
+            <span className="text-xs text-muted">مبلغ قابل پرداخت</span>
+            <span className="num text-2xl font-extrabold">
+              {formatNumber(selected.price)}{' '}
+              <span className="text-sm font-medium text-muted">تومان</span>
+            </span>
+          </div>
+          {discountPercent !== null && (
+            <span className="num rounded-full bg-gold/15 px-3 py-1 text-xs font-bold text-gold">
+              {formatNumber(discountPercent)}٪ تخفیف
+            </span>
+          )}
+        </div>
+
+        <button
+          type="button"
+          onClick={handleBuy}
+          disabled={pending}
+          className="hidden w-full items-center justify-center gap-2 rounded-xl bg-gold px-6 py-4 text-base font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60 lg:inline-flex"
+        >
+          <ShoppingBag size={20} aria-hidden />
+          {pending ? 'در حال افزودن...' : 'افزودن به سبد خرید'}
+        </button>
+
+        <div className="hidden flex-col gap-2 text-xs text-muted sm:flex-row sm:items-center sm:justify-between lg:flex">
+          <span className="inline-flex items-center gap-1.5">
+            <Zap size={15} className="text-gold" aria-hidden />
+            تحویل آنی پس از تأیید سفارش
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <ShieldCheck size={15} className="text-gold" aria-hidden />
+            ضمانت بازگشت وجه
+          </span>
+        </div>
+      </div>
+
       <fieldset className="flex flex-col gap-3">
-        <legend className="mb-1 text-sm font-bold">انتخاب پلن</legend>
-        <div className="flex max-h-80 flex-col gap-2 overflow-y-auto pe-1 sm:max-h-[336px]">
+        <legend className="mb-1 flex items-baseline gap-2 text-sm font-bold">
+          انتخاب پلن
+          <span className="text-xs font-medium text-muted">
+            {formatNumber(plans.length)} پلن فعال
+          </span>
+        </legend>
+
+        <div className="flex flex-col gap-2">
           {plans.map((plan) => {
             const isSelected = plan.id === selected.id
+            const hasDiscount = Boolean(plan.oldPrice && plan.oldPrice > plan.price)
             return (
               <label
                 key={plan.id}
-                className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3.5 transition ${
+                className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3.5 transition focus-within:ring-2 focus-within:ring-gold/50 focus-within:ring-offset-2 focus-within:ring-offset-background ${
                   isSelected
                     ? 'border-gold bg-gold/10'
                     : 'border-line bg-surface hover:border-gold/60'
@@ -68,17 +118,17 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
 
                 <span className="flex flex-1 flex-col gap-1">
                   <span className="text-sm font-semibold leading-6">{plan.label}</span>
-                  {plan.note && <span className="text-xs text-muted">{plan.note}</span>}
+                  {plan.note && <span className="text-[13px] leading-5 text-muted">{plan.note}</span>}
                 </span>
 
                 <span className="flex shrink-0 flex-col items-end gap-0.5">
                   <span className="num text-sm font-extrabold">
                     {formatNumber(plan.price)}
-                    <span className="ms-1 text-[11px] font-medium text-muted">تومان</span>
+                    <span className="ms-1 text-xs font-medium text-muted">تومان</span>
                   </span>
-                  {plan.oldPrice && plan.oldPrice > plan.price && (
-                    <span className="num text-[11px] text-muted line-through">
-                      {formatNumber(plan.oldPrice)}
+                  {hasDiscount && (
+                    <span className="num text-xs text-muted line-through">
+                      {formatNumber(plan.oldPrice as number)}
                     </span>
                   )}
                 </span>
@@ -88,42 +138,23 @@ export function PlanPicker({ productName, plans }: PlanPickerProps) {
         </div>
       </fieldset>
 
-      <div className="flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5">
-        <div className="flex items-end justify-between gap-3">
-          <div className="flex flex-col gap-1">
-            <span className="text-xs text-muted">مبلغ قابل پرداخت</span>
-            <span className="num text-2xl font-extrabold">
-              {formatNumber(selected.price)}{' '}
-              <span className="text-sm font-medium text-muted">تومان</span>
-            </span>
-          </div>
-          {selected.oldPrice && selected.oldPrice > selected.price && (
-            <span className="num rounded-full bg-gold/15 px-3 py-1 text-xs font-bold text-gold">
-              {formatNumber(Math.round((1 - selected.price / selected.oldPrice) * 100))}٪ تخفیف
-            </span>
-          )}
+      <div className="fixed inset-x-0 bottom-0 z-30 flex items-center justify-between gap-3 border-t border-line bg-surface/95 px-5 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md lg:hidden">
+        <div className="flex flex-col">
+          <span className="text-xs text-muted">مبلغ قابل پرداخت</span>
+          <span className="num text-lg font-extrabold">
+            {formatNumber(selected.price)}{' '}
+            <span className="text-xs font-medium text-muted">تومان</span>
+          </span>
         </div>
-
         <button
           type="button"
           onClick={handleBuy}
           disabled={pending}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gold px-6 py-4 text-base font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60"
+          className="inline-flex items-center justify-center gap-2 rounded-xl bg-gold px-5 py-3 text-sm font-extrabold text-gold-ink transition hover:bg-gold/90 disabled:opacity-60"
         >
-          <ShoppingBag size={20} aria-hidden />
-          {pending ? 'در حال افزودن...' : 'افزودن به سبد خرید'}
+          <ShoppingBag size={18} aria-hidden />
+          {pending ? 'در حال افزودن...' : 'افزودن به سبد'}
         </button>
-
-        <div className="flex flex-col gap-2 text-xs text-muted sm:flex-row sm:items-center sm:justify-between">
-          <span className="inline-flex items-center gap-1.5">
-            <Zap size={15} className="text-gold" aria-hidden />
-            تحویل آنی پس از تأیید سفارش
-          </span>
-          <span className="inline-flex items-center gap-1.5">
-            <ShieldCheck size={15} className="text-gold" aria-hidden />
-            ضمانت بازگشت وجه
-          </span>
-        </div>
       </div>
     </div>
   )

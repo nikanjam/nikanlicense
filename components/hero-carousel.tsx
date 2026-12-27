@@ -3,15 +3,18 @@
 import { useCallback, useEffect, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowLeft } from 'lucide-react'
+import { ArrowLeft, Pause, Play } from 'lucide-react'
 import type { Banner } from '@/lib/queries'
 
 const ROTATION_MS = 7000
 
 export function HeroCarousel({ banners }: { banners: Banner[] }) {
   const [active, setActive] = useState(0)
-  const [paused, setPaused] = useState(false)
+  const [hovered, setHovered] = useState(false)
+  const [pausedByUser, setPausedByUser] = useState(false)
+  const [reducedMotion, setReducedMotion] = useState(false)
   const total = banners.length
+  const autoplay = !hovered && !pausedByUser && !reducedMotion
 
   const goTo = useCallback(
     (index: number) => {
@@ -22,12 +25,20 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
   )
 
   useEffect(() => {
-    if (paused || total < 2) return
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const sync = () => setReducedMotion(query.matches)
+    sync()
+    query.addEventListener('change', sync)
+    return () => query.removeEventListener('change', sync)
+  }, [])
+
+  useEffect(() => {
+    if (!autoplay || total < 2) return
     const timer = window.setInterval(() => {
       setActive((current) => (current + 1) % total)
     }, ROTATION_MS)
     return () => window.clearInterval(timer)
-  }, [paused, total])
+  }, [autoplay, total])
 
   if (total === 0) return null
 
@@ -35,11 +46,11 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
     <section
       aria-roledescription="اسلایدر"
       aria-label="پیشنهادهای نیکان لایسنس"
-      className="relative h-[500px] overflow-hidden rounded-3xl border border-line bg-hero-shade sm:h-[440px] lg:h-[500px]"
-      onMouseEnter={() => setPaused(true)}
-      onMouseLeave={() => setPaused(false)}
-      onFocus={() => setPaused(true)}
-      onBlur={() => setPaused(false)}
+      className="relative h-[430px] overflow-hidden rounded-3xl border border-line bg-hero-shade sm:h-[440px] lg:h-[500px]"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onFocus={() => setHovered(true)}
+      onBlur={() => setHovered(false)}
     >
       {banners.map((banner, index) => {
         const isActive = index === active
@@ -65,7 +76,7 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
               className="absolute inset-0 sm:hidden"
               style={{
                 background:
-                  'linear-gradient(to top, rgba(6,17,15,0.97) 30%, rgba(6,17,15,0.72) 62%, rgba(6,17,15,0.35) 100%)',
+                  'linear-gradient(to top, rgba(6,17,15,0.97) 34%, rgba(6,17,15,0.74) 64%, rgba(6,17,15,0.32) 100%)',
               }}
             />
             <div
@@ -76,13 +87,13 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
               }}
             />
 
-            <div className="relative z-20 flex h-full flex-col justify-end gap-4 p-6 sm:max-w-[62%] sm:justify-center sm:p-10 lg:p-12">
+            <div className="relative z-20 flex h-full flex-col justify-end gap-3.5 p-5 pb-16 sm:max-w-[62%] sm:justify-center sm:gap-4 sm:p-10 sm:pb-10 lg:p-12">
               {banner.eyebrow && (
                 <span className="w-fit rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-xs font-semibold text-gold">
                   {banner.eyebrow}
                 </span>
               )}
-              <h2 className="text-balance text-2xl font-extrabold leading-[1.35] text-hero-ink sm:text-3xl lg:text-[2.5rem]">
+              <h2 className="text-balance text-2xl font-extrabold leading-[1.4] text-hero-ink sm:text-3xl lg:text-[2.5rem]">
                 {banner.title}
               </h2>
               {banner.subtitle && (
@@ -96,7 +107,7 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
                 className="mt-1 inline-flex w-fit items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-bold text-gold-ink transition hover:bg-gold/90"
               >
                 {banner.cta}
-                <ArrowLeft size={18} />
+                <ArrowLeft size={18} aria-hidden />
               </Link>
             </div>
           </article>
@@ -104,7 +115,21 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
       })}
 
       {total > 1 && (
-        <div className="absolute bottom-5 left-5 z-30 flex items-center gap-2 sm:left-10 lg:left-12">
+        <div className="absolute bottom-4 left-4 z-30 flex items-center gap-1 rounded-full bg-hero-shade/55 p-1.5 backdrop-blur-sm sm:left-8">
+          <button
+            type="button"
+            onClick={() => setPausedByUser((value) => !value)}
+            aria-pressed={pausedByUser}
+            aria-label={pausedByUser ? 'پخش خودکار اسلایدها' : 'توقف پخش خودکار اسلایدها'}
+            className="grid size-8 place-items-center rounded-full text-hero-ink/80 transition hover:bg-hero-ink/10 hover:text-hero-ink"
+          >
+            {pausedByUser ? (
+              <Play size={14} aria-hidden />
+            ) : (
+              <Pause size={14} aria-hidden />
+            )}
+          </button>
+
           {banners.map((banner, index) => (
             <button
               key={banner.id}
@@ -112,10 +137,14 @@ export function HeroCarousel({ banners }: { banners: Banner[] }) {
               onClick={() => goTo(index)}
               aria-label={`نمایش اسلاید ${index + 1}`}
               aria-current={index === active}
-              className={`h-2 rounded-full transition-all ${
-                index === active ? 'w-7 bg-gold' : 'w-2 bg-hero-ink/40 hover:bg-hero-ink/70'
-              }`}
-            />
+              className="grid h-8 w-6 place-items-center"
+            >
+              <span
+                className={`block h-1.5 rounded-full transition-all ${
+                  index === active ? 'w-5 bg-gold' : 'w-1.5 bg-hero-ink/50 hover:bg-hero-ink/80'
+                }`}
+              />
+            </button>
           ))}
         </div>
       )}

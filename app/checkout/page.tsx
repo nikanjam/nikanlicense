@@ -25,7 +25,7 @@ export default async function CheckoutPage() {
     <div className="flex min-h-screen flex-col">
       <SiteHeader />
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-5 pt-8">
+      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-5 pt-8">
         <h1 className="text-2xl font-extrabold sm:text-3xl">تکمیل سفارش</h1>
         <p className="mt-2 text-sm text-muted">
           اطلاعات تماس‌تان را وارد کنید؛ سفارش ثبت می‌شود و برای هماهنگی پرداخت با شما تماس می‌گیریم.
@@ -42,7 +42,7 @@ export default async function CheckoutPage() {
                   <div className="flex min-w-0 flex-col gap-0.5">
                     <span className="font-semibold">{line.productName}</span>
                     <span className="text-xs leading-relaxed text-muted">{line.planLabel}</span>
-                    <span className="num text-[11px] text-muted">تعداد: {formatNumber(line.qty)}</span>
+                    <span className="num text-xs text-muted">تعداد: {formatNumber(line.qty)}</span>
                   </div>
                   <span className="num shrink-0 text-sm font-bold">
                     {formatNumber(line.price * line.qty)}

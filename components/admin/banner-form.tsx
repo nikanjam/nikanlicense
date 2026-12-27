@@ -66,7 +66,7 @@ export function BannerForm({ banner }: { banner?: Banner }) {
               required
               maxLength={300}
               dir="ltr"
-              placeholder="/banners/hero-ai.png"
+              placeholder="/banners/hero-ai.webp"
               defaultValue={banner?.image}
               className={inputClass}
             />

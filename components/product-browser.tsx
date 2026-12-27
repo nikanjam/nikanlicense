@@ -1,8 +1,9 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import { Search } from 'lucide-react'
+import { Search, X } from 'lucide-react'
 import { ProductCard } from '@/components/product-card'
+import { formatNumber } from '@/lib/format'
 import type { StoreProduct } from '@/lib/queries'
 
 const ALL = 'همه'
@@ -25,8 +26,15 @@ export function ProductBrowser({ products }: { products: StoreProduct[] }) {
     })
   }, [products, category, query])
 
+  const isFiltered = category !== ALL || query.trim() !== ''
+
+  const resetFilters = () => {
+    setCategory(ALL)
+    setQuery('')
+  }
+
   return (
-    <div className="flex flex-col gap-6">
+    <div className="flex flex-col gap-5">
       <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
         <div className="flex flex-wrap gap-2">
           {categories.map((item) => (
@@ -35,7 +43,7 @@ export function ProductBrowser({ products }: { products: StoreProduct[] }) {
               type="button"
               aria-pressed={category === item}
               onClick={() => setCategory(item)}
-              className={`rounded-full border px-4 py-2 text-xs font-semibold transition sm:text-sm ${
+              className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                 category === item
                   ? 'border-brand bg-brand text-brand-ink'
                   : 'border-line bg-surface text-muted hover:border-gold hover:text-foreground'
@@ -63,12 +71,30 @@ export function ProductBrowser({ products }: { products: StoreProduct[] }) {
         </label>
       </div>
 
+      {isFiltered && (
+        <div className="flex items-center justify-between gap-3">
+          <p className="text-sm text-muted" aria-live="polite">
+            {visible.length > 0
+              ? `${formatNumber(visible.length)} محصول پیدا شد`
+              : 'محصولی پیدا نشد'}
+          </p>
+          <button
+            type="button"
+            onClick={resetFilters}
+            className="inline-flex items-center gap-1 rounded-full border border-line px-3 py-1.5 text-xs font-semibold text-muted transition hover:border-gold hover:text-foreground"
+          >
+            <X size={14} aria-hidden />
+            حذف فیلترها
+          </button>
+        </div>
+      )}
+
       {visible.length === 0 ? (
         <p className="rounded-2xl border border-dashed border-line px-5 py-12 text-center text-sm text-muted">
           محصولی با این مشخصات پیدا نشد. عبارت دیگری را امتحان کنید.
         </p>
       ) : (
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 xl:grid-cols-4">
           {visible.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}

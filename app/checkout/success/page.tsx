@@ -34,7 +34,10 @@ export default async function CheckoutSuccessPage({ searchParams }: SuccessPageP
     <div className="flex min-h-screen flex-col">
       <SiteHeader />
 
-      <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-5 py-16">
+      <main
+        id="main-content"
+        className="mx-auto flex w-full max-w-2xl flex-1 flex-col items-center justify-center px-5 py-16"
+      >
         <div className="flex w-full flex-col items-center gap-5 rounded-3xl border border-line bg-surface p-8 text-center sm:p-12">
           <span className="grid size-16 place-items-center rounded-2xl bg-gold/15 text-gold">
             <CheckCircle2 size={32} aria-hidden />

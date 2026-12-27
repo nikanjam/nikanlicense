@@ -57,11 +57,23 @@ export default async function HomePage() {
   const [banners, products] = await Promise.all([getActiveBanners(), getStoreProducts()])
   const categories = new Set(products.map((product) => product.category))
 
+  const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: FAQS.map((faq) => ({
+      '@type': 'Question',
+      name: faq.question,
+      acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+  }
+
   return (
     <div className="flex min-h-screen flex-col" id="top">
       <SiteHeader />
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-5">
+      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-5">
+        <h1 className="sr-only">نیکان لایسنس؛ خرید اشتراک و اکانت اورجینال با تحویل آنی</h1>
+
         <section className="pt-6" aria-label="بنرهای معرفی">
           <HeroCarousel banners={banners} />
         </section>
@@ -72,12 +84,12 @@ export default async function HomePage() {
               key={item.title}
               className="flex items-center gap-2.5 rounded-2xl border border-line bg-surface p-3 sm:gap-3 sm:p-4"
             >
-              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-gold/15 text-gold sm:size-10">
+              <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-gold/15 text-gold">
                 <item.icon size={18} aria-hidden />
               </span>
-              <span className="flex flex-col">
-                <span className="whitespace-nowrap text-[13px] font-bold sm:text-sm">{item.title}</span>
-                <span className="text-[10px] leading-relaxed text-muted sm:text-[11px]">{item.text}</span>
+              <span className="flex flex-col gap-0.5">
+                <span className="text-sm font-bold">{item.title}</span>
+                <span className="text-xs leading-relaxed text-muted">{item.text}</span>
               </span>
             </div>
           ))}
@@ -86,9 +98,9 @@ export default async function HomePage() {
         <section id="products" className="scroll-mt-24 pt-16" aria-labelledby="products-title">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
             <div className="flex flex-col gap-1.5">
-              <h1 id="products-title" className="text-balance text-2xl font-extrabold sm:text-3xl">
+              <h2 id="products-title" className="text-balance text-2xl font-extrabold sm:text-3xl">
                 پرفروش‌ترین اشتراک‌ها
-              </h1>
+              </h2>
               <p className="text-sm text-muted">
                 {formatNumber(products.length)} محصول در {formatNumber(categories.size)} دسته‌بندی؛
                 پلن دلخواهت را انتخاب کن.
@@ -114,7 +126,7 @@ export default async function HomePage() {
                 <span className="num grid size-10 place-items-center rounded-full bg-brand text-sm font-extrabold text-gold">
                   {formatNumber(index + 1)}
                 </span>
-                <h3 className="text-base font-bold">{step.title}</h3>
+                <h3 className="text-lg font-bold">{step.title}</h3>
                 <p className="text-sm leading-relaxed text-muted">{step.text}</p>
               </li>
             ))}
@@ -148,6 +160,11 @@ export default async function HomePage() {
           </div>
         </section>
       </main>
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
 
       <SiteFooter />
     </div>

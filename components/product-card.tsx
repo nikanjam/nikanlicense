@@ -18,25 +18,29 @@ export function ProductCard({ product }: { product: StoreProduct }) {
           sizes="(min-width: 1280px) 270px, (min-width: 768px) 30vw, 45vw"
           className="object-cover transition duration-500 group-hover:scale-[1.04]"
         />
+        <span
+          aria-hidden
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-surface to-transparent"
+        />
         {product.badge && (
-          <span className="absolute start-3 top-3 rounded-full bg-gold px-2.5 py-1 text-[11px] font-bold text-gold-ink">
+          <span className="absolute start-3 top-3 rounded-full bg-gold px-2.5 py-1 text-xs font-bold text-gold-ink">
             {product.badge}
           </span>
         )}
       </div>
 
       <div className="flex flex-1 flex-col gap-1.5 p-4">
-        <span className="text-xs text-muted">{product.brand}</span>
+        <span className="text-xs font-medium tracking-wide text-muted">{product.brand}</span>
         <h3 className="text-base font-bold leading-6">{product.name}</h3>
-        <p className="line-clamp-2 text-xs leading-relaxed text-muted">{product.tagline}</p>
+        <p className="line-clamp-2 text-[13px] leading-6 text-muted">{product.tagline}</p>
 
         <div className="mt-auto flex items-end justify-between gap-2 pt-3">
-          <div className="flex flex-col">
-            <span className="text-[11px] text-muted">
+          <div className="flex flex-col gap-0.5">
+            <span className="text-xs text-muted">
               {product.planCount > 1 ? `${formatNumber(product.planCount)} پلن` : 'یک پلن'}
             </span>
-            <span className="num text-sm font-extrabold">
-              {product.planCount > 1 && <span className="font-medium text-muted">از </span>}
+            <span className="num text-base font-extrabold">
+              {product.planCount > 1 && <span className="text-xs font-medium text-muted">از </span>}
               {formatNumber(product.minPrice)}{' '}
               <span className="text-xs font-medium text-muted">تومان</span>
             </span>

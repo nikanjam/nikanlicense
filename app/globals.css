@@ -46,6 +46,7 @@
   --color-gold: var(--gold);
   --color-gold-ink: var(--gold-ink);
   --color-danger: var(--danger);
+  --color-ring: var(--ring);
   --color-hero-shade: var(--hero-shade);
   --color-hero-ink: var(--hero-ink);
 
@@ -87,5 +88,19 @@
 @layer utilities {
   .num {
     font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

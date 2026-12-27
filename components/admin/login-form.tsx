@@ -89,7 +89,7 @@ export function AdminLoginForm({ mode }: LoginFormProps) {
           className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
         />
         {mode === 'setup' && (
-          <span className="text-[11px] text-muted">حداقل ۸ کاراکتر. این حساب فقط یک بار ساخته می‌شود.</span>
+          <span className="text-xs text-muted">حداقل ۸ کاراکتر. این حساب فقط یک بار ساخته می‌شود.</span>
         )}
       </div>
 

@@ -21,7 +21,7 @@ export default async function CartPage() {
     <div className="flex min-h-screen flex-col">
       <SiteHeader />
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-5 pt-8">
+      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-5 pt-8">
         <h1 className="text-2xl font-extrabold sm:text-3xl">سبد خرید</h1>
 
         {lines.length === 0 ? (

@@ -100,7 +100,7 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
               required
               maxLength={300}
               dir="ltr"
-              placeholder="/products/chatgpt-plus.png"
+              placeholder="/products/chatgpt-plus.webp"
               defaultValue={product?.image}
               className={inputClass}
             />
@@ -110,8 +110,8 @@ export function ProductForm({ product }: { product?: AdminProduct }) {
               </span>
             )}
           </div>
-          <span className="text-[11px] text-muted">
-            تصاویر موجود در پوشه public/products هستند؛ مثلاً /products/canva-pro.png
+          <span className="text-xs text-muted">
+            تصاویر موجود در پوشه public/products هستند؛ مثلاً /products/canva-pro.webp
           </span>
         </div>
 

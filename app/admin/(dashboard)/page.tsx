@@ -94,7 +94,7 @@ export default async function AdminHomePage({ searchParams }: AdminHomeProps) {
                 <td className="num px-4 py-3">{formatNumber(product.sort_order)}</td>
                 <td className="px-4 py-3">
                   <span
-                    className={`inline-flex rounded-full px-2.5 py-1 text-[11px] font-bold ${
+                    className={`inline-flex rounded-full px-2.5 py-1 text-xs font-bold ${
                       product.active
                         ? 'bg-gold/15 text-gold'
                         : 'bg-surface-2 text-muted'

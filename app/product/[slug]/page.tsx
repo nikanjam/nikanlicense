@@ -46,7 +46,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     <div className="flex min-h-screen flex-col">
       <SiteHeader />
 
-      <main className="mx-auto w-full max-w-6xl flex-1 px-5 pt-6">
+      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-5 pb-28 pt-6 lg:pb-0">
         <nav aria-label="مسیر صفحه" className="flex flex-wrap items-center gap-1 text-xs text-muted">
           <Link href="/" className="transition hover:text-foreground">
             خانه

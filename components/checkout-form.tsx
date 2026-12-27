@@ -14,7 +14,7 @@ export function CheckoutForm() {
       <h2 className="text-base font-bold">اطلاعات تماس</h2>
 
       <div className="flex flex-col gap-1.5">
-        <label htmlFor="customerName" className="text-xs font-semibold text-muted">
+        <label htmlFor="customerName" className="text-sm font-semibold">
           نام و نام خانوادگی
         </label>
         <input
@@ -30,7 +30,7 @@ export function CheckoutForm() {
       </div>
 
       <div className="flex flex-col gap-1.5">
-        <label htmlFor="contact" className="text-xs font-semibold text-muted">
+        <label htmlFor="contact" className="text-sm font-semibold">
           شماره تماس یا آیدی تلگرام
         </label>
         <input
@@ -42,13 +42,13 @@ export function CheckoutForm() {
           placeholder="۰۹۱۲۳۴۵۶۷۸۹ یا @username"
           className="w-full rounded-xl border border-line px-4 py-3 text-sm outline-none transition focus:border-gold"
         />
-        <span className="text-[11px] text-muted">
+        <span className="text-xs text-muted">
           اطلاعات تحویل اشتراک از همین راه برای شما ارسال می‌شود.
         </span>
       </div>
 
       <div className="flex flex-col gap-1.5">
-        <label htmlFor="note" className="text-xs font-semibold text-muted">
+        <label htmlFor="note" className="text-sm font-semibold">
           توضیحات (اختیاری)
         </label>
         <textarea
@@ -80,7 +80,7 @@ export function CheckoutForm() {
         {pending ? 'در حال ثبت سفارش...' : 'ثبت نهایی سفارش'}
       </button>
 
-      <p className="text-center text-[11px] leading-relaxed text-muted">
+      <p className="text-center text-xs leading-relaxed text-muted">
         با ثبت سفارش، کارشناسان ما برای هماهنگی پرداخت و تحویل با شما تماس می‌گیرند.
       </p>
     </form>
