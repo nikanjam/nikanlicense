@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ChevronLeft, Clock, HeartHandshake, ShieldCheck } from 'lucide-react'
+import { ArrowLeft, ChevronLeft, Clock, HeartHandshake, ShieldCheck, Sparkles } from 'lucide-react'
 import { PlanPicker } from '@/components/plan-picker'
 import { ProductCard } from '@/components/product-card'
 import { SiteFooter } from '@/components/site-footer'
@@ -32,18 +32,28 @@ const HIGHLIGHTS = [
   { icon: HeartHandshake, text: 'پشتیبانی انسانی تا پایان دوره اشتراک' },
 ]
 
+const RELATED_LIMIT = 4
+
 export default async function ProductPage({ params }: ProductPageProps) {
   const { slug } = await params
   const product = await getProductBySlug(slug)
   if (!product || !product.active) notFound()
 
   const products = await getStoreProducts()
-  const related = products
-    .filter((item) => item.category === product.category && item.id !== product.id)
-    .slice(0, 4)
+  const sameCategory = products.filter(
+    (item) => item.category === product.category && item.id !== product.id,
+  )
+  const popularElsewhere = products
+    .filter((item) => item.category !== product.category && item.id !== product.id)
+    .sort(
+      (a, b) => Number(b.featured) - Number(a.featured) || b.planCount - a.planCount,
+    )
+  // Fill the row with popular picks when the category doesn't have enough siblings.
+  const related = [...sameCategory, ...popularElsewhere].slice(0, RELATED_LIMIT)
+  const categoryHref = `/?category=${encodeURIComponent(product.category)}#products`
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="flex min-h-screen flex-col" id="top">
       <SiteHeader />
 
       <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-5 pb-28 pt-6 lg:pb-0">
@@ -52,7 +62,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
             خانه
           </Link>
           <ChevronLeft size={14} aria-hidden />
-          <Link href="/#products" className="transition hover:text-foreground">
+          <Link href={categoryHref} className="transition hover:text-foreground">
             {product.category}
           </Link>
           <ChevronLeft size={14} aria-hidden />
@@ -61,7 +71,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
         <div className="mt-5 grid gap-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <div className="flex flex-col gap-5">
-            <div className="overflow-hidden rounded-[1.75rem] border border-line bg-hero-shade">
+            <div className="relative overflow-hidden rounded-[1.75rem] border border-line bg-hero-shade">
+              <div className="stage-grid pointer-events-none absolute inset-0 opacity-60" />
               <div className="relative aspect-square">
                 <Image
                   src={product.image}
@@ -72,7 +83,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   className="object-cover"
                 />
                 {product.badge && (
-                  <span className="absolute start-4 top-4 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink">
+                  <span className="absolute start-4 top-4 inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink shadow-lg shadow-hero-shade/30">
+                    <Sparkles size={13} aria-hidden />
                     {product.badge}
                   </span>
                 )}
@@ -117,13 +129,36 @@ export default async function ProductPage({ params }: ProductPageProps) {
         </div>
 
         {related.length > 0 && (
-          <section className="pt-16" aria-labelledby="related-title">
-            <h2 id="related-title" className="text-xl font-extrabold sm:text-2xl">
-              محصولات مشابه
-            </h2>
-            <div className="mt-5 grid grid-cols-2 gap-4 md:grid-cols-3 xl:grid-cols-4">
-              {related.map((item) => (
-                <ProductCard key={item.id} product={item} />
+          <section className="pt-20" aria-labelledby="related-title">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <div className="flex flex-col gap-2">
+                <span className="eyebrow">
+                  <Sparkles size={13} aria-hidden />
+                  پیشنهاد نیکان
+                </span>
+                <h2
+                  id="related-title"
+                  className="text-balance text-2xl font-extrabold sm:text-3xl"
+                >
+                  محصولات مشابه
+                </h2>
+                <p className="max-w-xl text-sm leading-relaxed text-muted">
+                  اگر دنبال جایگزین یا مکمل {product.name} هستی، این‌ها را هم ببین؛ همه با تحویل
+                  آنی و ضمانت بازگشت.
+                </p>
+              </div>
+              <Link
+                href="/#products"
+                className="inline-flex w-fit items-center gap-1.5 rounded-full border border-line bg-surface px-4 py-2 text-xs font-bold text-muted transition hover:border-brand/60 hover:text-foreground"
+              >
+                دیدن همه محصولات
+                <ArrowLeft size={14} aria-hidden />
+              </Link>
+            </div>
+
+            <div className="mt-7 grid grid-cols-2 gap-3 sm:gap-5 md:grid-cols-4">
+              {related.map((item, index) => (
+                <ProductCard key={item.id} product={item} index={index} />
               ))}
             </div>
           </section>

@@ -155,6 +155,23 @@ export async function getStoreProducts(): Promise<StoreProduct[]> {
   }))
 }
 
+export type StoreCategory = {
+  name: string
+  count: number
+}
+
+export async function getStoreCategories(): Promise<StoreCategory[]> {
+  const rows = await query<{ category: string; count: number }>(
+    `select p.category, count(*)::int as count
+     from products p
+     where p.active
+       and exists (select 1 from plans pl where pl.product_id = p.id and pl.active)
+     group by p.category
+     order by count desc, p.category`,
+  )
+  return rows.map((row) => ({ name: row.category, count: row.count }))
+}
+
 export async function getProductBySlug(slug: string): Promise<ProductDetail | null> {
   const products = await query<ProductDb>(
     `select id, slug, name, brand, category, tagline, description, image, badge, featured, active, sort_order
