@@ -56,7 +56,7 @@ export function CanvaSpotlight({ product }: { product: StoreProduct }) {
             alt=""
             fill
             sizes="(min-width: 640px) 48vw, 100vw"
-            className="object-contain p-8 drop-shadow-[0_26px_36px_rgba(5,7,15,0.55)] sm:p-10"
+            className="logo-shadow object-contain p-8 sm:p-10"
           />
           <div
             className="absolute inset-0"

@@ -81,7 +81,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   fill
                   priority
                   sizes="(min-width: 1024px) 540px, 100vw"
-                  className="object-contain p-12 drop-shadow-[0_30px_40px_rgba(5,7,15,0.55)] sm:p-16"
+                  className="logo-shadow object-contain p-12 sm:p-16"
                 />
                 {product.badge && (
                   <span className="absolute start-4 top-4 inline-flex items-center gap-1 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-ink shadow-lg shadow-hero-shade/30">

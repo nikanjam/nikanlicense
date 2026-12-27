@@ -179,7 +179,9 @@ html[data-theme='dark'] {
 
   .product-tile {
     position: relative;
-    filter: drop-shadow(0 16px 18px rgba(5, 7, 15, 0.28));
+    filter:
+      drop-shadow(0 10px 12px rgba(5, 7, 15, 0.4))
+      drop-shadow(0 24px 26px rgba(5, 7, 15, 0.5));
     transition:
       transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
       filter 0.55s ease;
@@ -188,7 +190,15 @@ html[data-theme='dark'] {
   .group:hover .product-tile,
   .group:focus-visible .product-tile {
     transform: translateY(-0.85rem) rotate(-3deg) scale(1.08);
-    filter: drop-shadow(0 24px 28px color-mix(in oklab, var(--brand) 38%, rgba(5, 7, 15, 0.35)));
+    filter:
+      drop-shadow(0 12px 14px rgba(5, 7, 15, 0.48))
+      drop-shadow(0 34px 34px color-mix(in oklab, var(--brand) 45%, rgba(5, 7, 15, 0.62)));
+  }
+
+  .logo-shadow {
+    filter:
+      drop-shadow(0 12px 16px rgba(5, 7, 15, 0.7))
+      drop-shadow(0 40px 48px rgba(5, 7, 15, 0.9));
   }
 
   .card-enter {
